@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Element Networks – Landing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @keyframes hero-gradient-shift {
+        0%, 100% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+      }
+      .hero-gradient-bg {
+        background: linear-gradient(
+          to bottom,
+          #e0f2fe 0%,
+          #ffffff 100%
+        );
+        background-size: 100% 100%;
+        animation: hero-gradient-shift 8s ease-in-out infinite;
+      }
+    </style>
+  </head>
+  <body class="bg-white">
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-100 sticky top-0 z-50 shadow-sm">
+      <nav class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <!-- Logo -->
+          <a href="index.html" class="flex items-center">
+            <div class="text-2xl tracking-tight text-slate-800">
+              Element <span class="text-slate-400">Networks</span>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <div class="hidden md:flex items-center space-x-8">
+            <a
+              href="index.html"
+              class="text-sm text-slate-800"
+            >
+              Home
+            </a>
+            <a
+              href="about.html"
+              class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+            >
+              About
+            </a>
+            <a
+              href="services.html"
+              class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+            >
+              Services
+            </a>
+            <a
+              href="case-studies.html"
+              class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+            >
+              Case Studies
+            </a>
+            <a
+              href="contact.html"
+              class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+            >
+              Contact
+            </a>
+            <a
+              href="contact.html"
+              class="px-6 py-2.5 bg-slate-800 text-white text-sm rounded-lg hover:bg-slate-700 transition-colors shadow-sm"
+            >
+              Get a Quote
+            </a>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobile-menu-toggle"
+            class="md:hidden p-2 text-slate-600 hover:text-slate-800"
+            aria-label="Toggle navigation"
+          >
+            <!-- Icon swapped via JS -->
+            <span id="mobile-menu-icon-open">
+              <!-- Menu icon (3 bars) -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </span>
+            <span id="mobile-menu-icon-close" class="hidden">
+              <!-- X icon -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M6 18L18 6M6 6l12 12"
+                />
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div
+          id="mobile-menu"
+          class="md:hidden py-4 border-t border-gray-100 hidden"
+        >
+          <div class="flex flex-col space-y-4">
+            <a
+              href="index.html"
+              class="text-sm text-slate-800"
+            >
+              Home
+            </a>
+            <a
+              href="about.html"
+              class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+            >
+              About
+            </a>
+            <a
+              href="services.html"
+              class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+            >
+              Services
+            </a>
+            <a
+              href="case-studies.html"
+              class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+            >
+              Case Studies
+            </a>
+            <a
+              href="contact.html"
+              class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+            >
+              Contact
+            </a>
+            <a
+              href="contact.html"
+              class="px-6 py-2.5 bg-slate-800 text-white text-sm rounded-lg hover:bg-slate-700 transition-colors shadow-sm text-center"
+            >
+              Get a Quote
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="relative overflow-hidden hero-gradient-bg min-h-[28rem]">
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-24 lg:py-32">
+          <div class="flex flex-col items-center text-center">
+            <h1
+              class="text-5xl lg:text-6xl text-slate-900 mb-6 tracking-tight max-w-4xl"
+            >
+              Transforming Network Infrastructure
+            </h1>
+            <p class="text-lg text-slate-500 mb-8 leading-relaxed max-w-2xl">
+              Delivering comprehensive network, wireless, and security
+              solutions to public and private sector organizations island-wide.
+            </p>
+            <a
+              href="contact.html"
+              class="inline-flex items-center px-8 py-3.5 bg-slate-800 text-white rounded-lg hover:bg-slate-700 transition-colors shadow-md hover:shadow-lg"
+            >
+              Get Started
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="ml-2 w-5 h-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 5l7 7-7 7"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Video Section -->
+      <section class="py-16 bg-white">
+        <div class="max-w-5xl mx-auto px-6 lg:px-8">
+          <div class="rounded-2xl overflow-hidden shadow-xl bg-slate-900 aspect-video">
+            <video
+              class="w-full h-full object-cover"
+              autoplay
+              muted
+              playsinline
+              loop
+              controls
+              poster="https://images.unsplash.com/photo-1762279389045-110301edeecc?w=800&q=80"
+            >
+              <!-- Replace src with your own video URL -->
+              <source
+                src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+                type="video/mp4"
+              />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <!-- Highlights / Services Section -->
+      <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div
+              class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow"
+            >
+              <div class="mb-4">
+                <!-- Icon substitute -->
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center text-sm font-medium"
+                >
+                  MS
+                </div>
+              </div>
+              <h3 class="text-xl text-slate-900 mb-3">Managed Services</h3>
+              <p class="text-sm text-slate-500 leading-relaxed">
+                Comprehensive network assessment, design, and implementation
+                services supported by our dedicated operations center.
+              </p>
+            </div>
+
+            <div
+              class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow"
+            >
+              <div class="mb-4">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center text-sm font-medium"
+                >
+                  CS
+                </div>
+              </div>
+              <h3 class="text-xl text-slate-900 mb-3">Cyber Security</h3>
+              <p class="text-sm text-slate-500 leading-relaxed">
+                Advanced security solutions with proactive threat detection,
+                intrusion prevention, and compliance management.
+              </p>
+            </div>
+
+            <div
+              class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow"
+            >
+              <div class="mb-4">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center text-sm font-medium"
+                >
+                  ID
+                </div>
+              </div>
+              <h3 class="text-xl text-slate-900 mb-3">Infrastructure Design</h3>
+              <p class="text-sm text-slate-500 leading-relaxed">
+                Customized network architectures tailored to your unique
+                requirements, from LAN to WAN and wireless solutions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Case Studies Teaser -->
+      <section class="py-16 bg-sky-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+          <h2 class="text-3xl text-slate-900 mb-4 tracking-tight">
+            Selected Case Studies
+          </h2>
+          <p class="text-lg text-slate-500 max-w-2xl mx-auto mb-8">
+            Explore how Element Networks has delivered robust network and
+            security solutions for leading organizations.
+          </p>
+          <a
+            href="case-studies.html"
+            class="inline-flex items-center px-8 py-3.5 bg-slate-800 text-white rounded-lg hover:bg-slate-700 transition-colors shadow-md hover:shadow-lg"
+          >
+            View Our Work &amp; Partnerships
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="ml-2 w-5 h-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+          <h2 class="text-3xl lg:text-4xl text-slate-900 mb-4 tracking-tight">
+            Ready to Transform Your Network?
+          </h2>
+          <p class="text-lg text-slate-500 mb-8 max-w-2xl mx-auto">
+            Partner with Element Networks for cutting-edge infrastructure
+            solutions tailored to your business needs.
+          </p>
+          <a
+            href="services.html"
+            class="inline-flex items-center px-8 py-3.5 bg-slate-800 text-white rounded-lg hover:bg-slate-700 transition-colors shadow-md hover:shadow-lg"
+          >
+            Explore Our Services
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="ml-2 w-5 h-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 mt-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+          <!-- Logo and Description -->
+          <div>
+            <div class="text-xl tracking-tight text-slate-800 mb-4">
+              Element <span class="text-slate-400">Networks</span>
+            </div>
+            <p class="text-sm text-slate-500 leading-relaxed">
+              Delivering transformational network, wireless, and security
+              solutions to organizations across the island.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h3 class="text-sm text-slate-800 mb-4">Quick Links</h3>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="index.html"
+                  class="text-sm text-slate-800"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  href="about.html"
+                  class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html"
+                  class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a
+                  href="case-studies.html"
+                  class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+                  >Case Studies</a
+                >
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div>
+            <h3 class="text-sm text-slate-800 mb-4">Contact Us</h3>
+            <div class="space-y-3">
+              <div class="flex items-center space-x-2 text-sm text-slate-500">
+                <!-- Mail icon -->
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-4 w-4"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                  />
+                </svg>
+                <a
+                  href="mailto:info@element-networks.com"
+                  class="hover:text-slate-800 transition-colors"
+                >
+                  info@element-networks.com
+                </a>
+              </div>
+              <div class="flex items-center space-x-2 text-sm text-slate-500">
+                <!-- Phone icon -->
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-4 w-4"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 5a2 2 0 012-2h2.28a1 1 0 01.95.68l1.1 3.3a1 1 0 01-.27 1.02L8.09 9.91a11.05 11.05 0 005 5l1.9-1.02a1 1 0 011.02-.27l3.3 1.1a1 1 0 01.68.95V19a2 2 0 01-2 2h-1C9.16 21 3 14.84 3 7V6a1 1 0 011-1z"
+                  />
+                </svg>
+                <a
+                  href="tel:02522"
+                  class="hover:text-slate-800 transition-colors"
+                >
+                  025 22
+                </a>
+              </div>
+              <div class="flex space-x-3 mt-4">
+                <!-- Simple social placeholders -->
+                <a
+                  href="#"
+                  class="text-slate-400 hover:text-slate-800 transition-colors text-sm"
+                  aria-label="LinkedIn"
+                >
+                  in
+                </a>
+                <a
+                  href="#"
+                  class="text-slate-400 hover:text-slate-800 transition-colors text-sm"
+                  aria-label="Twitter"
+                >
+                  tw
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="pt-8 border-t border-gray-100">
+          <p class="text-sm text-slate-400 text-center">
+            © 2026 Element Networks. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('mobile-menu-icon-open');
+      const iconClose = document.getElementById('mobile-menu-icon-close');
+
+      if (mobileToggle && mobileMenu && iconOpen && iconClose) {
+        mobileToggle.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden', !isHidden);
+          iconOpen.classList.toggle('hidden', !isHidden);
+          iconClose.classList.toggle('hidden', isHidden);
+        });
+
+        mobileMenu.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            iconOpen.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+          });
+        });
+      }
+    </script>
+  </body>
+</html>

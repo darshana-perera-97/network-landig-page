@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Case Studies - Element Networks</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-[#050505] text-white">
+    <header class="sticky top-0 z-50 border-b border-[#8B0000]/30 bg-[#050505]/95 backdrop-blur-md">
+      <div class="mx-auto max-w-7xl px-6 py-4">
+        <div class="flex items-center justify-between">
+          <a href="index.html" class="flex items-center gap-3 group">
+            <div class="relative">
+              <div class="h-8 w-8 rounded-full border-2 border-[#FF0000] flex items-center justify-center text-xs font-bold text-[#FF0000]">EN</div>
+              <div class="absolute inset-0 bg-[#FF0000] blur-xl opacity-0 group-hover:opacity-30 transition-opacity duration-300"></div>
+            </div>
+            <span class="text-xl font-black tracking-wider text-white uppercase">Element Networks</span>
+          </a>
+          <nav class="hidden md:flex items-center gap-8 text-sm font-bold tracking-wider">
+            <a href="index.html" class="text-white/70 hover:text-white transition-colors">HOME</a>
+            <a href="about.html" class="text-white/70 hover:text-white transition-colors">ABOUT</a>
+            <a href="services.html" class="text-white/70 hover:text-white transition-colors">SERVICES</a>
+            <a href="case-studies.html" class="relative text-[#FF0000]">CASE STUDIES<div class="absolute -bottom-1 left-0 right-0 h-0.5 bg-[#FF0000] shadow-[0_0_8px_rgba(255,0,0,0.8)]"></div></a>
+            <a href="contact.html" class="text-white/70 hover:text-white transition-colors">CONTACT</a>
+          </nav>
+          <a href="contact.html" class="group relative overflow-hidden rounded px-6 py-2.5 bg-[#FF0000] font-bold tracking-wide text-white shadow-[0_0_20px_rgba(255,0,0,0.5)] transition-all duration-300 hover:shadow-[0_0_30px_rgba(255,0,0,0.8)] hover:scale-105">
+            <span class="relative z-10">GET A QUOTE</span>
+            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="relative overflow-hidden border-b border-[#8B0000]/30">
+        <div class="absolute inset-0 bg-gradient-to-b from-[#121212] to-[#050505]"></div>
+        <div class="relative mx-auto max-w-7xl px-6 py-32">
+          <div class="max-w-4xl">
+            <h1 class="mb-6 text-5xl md:text-6xl font-black tracking-tight text-white uppercase">
+              Case <span class="text-[#FF0000]">Studies</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-white/70 leading-relaxed">
+              Real-world implementations across diverse industries, delivering measurable results.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filter -->
+      <section class="border-b border-[#8B0000]/30 bg-[#121212] py-6">
+        <div class="mx-auto max-w-7xl px-6">
+          <div class="flex items-center gap-4 overflow-x-auto">
+            <span class="text-sm font-bold text-white/60 uppercase tracking-wider whitespace-nowrap">Filter:</span>
+            <div class="flex gap-3" id="filter-buttons">
+              <button type="button" data-filter="All" class="case-filter px-4 py-2 rounded font-bold text-sm tracking-wider transition-all duration-300 whitespace-nowrap bg-[#FF0000] text-white shadow-[0_0_20px_rgba(255,0,0,0.5)]">All</button>
+              <button type="button" data-filter="Health" class="case-filter px-4 py-2 rounded font-bold text-sm tracking-wider transition-all duration-300 whitespace-nowrap bg-[#050505] text-white/60 border border-[#8B0000]/30 hover:border-[#FF0000] hover:text-white">Health</button>
+              <button type="button" data-filter="Hospitality" class="case-filter px-4 py-2 rounded font-bold text-sm tracking-wider transition-all duration-300 whitespace-nowrap bg-[#050505] text-white/60 border border-[#8B0000]/30 hover:border-[#FF0000] hover:text-white">Hospitality</button>
+              <button type="button" data-filter="Construction" class="case-filter px-4 py-2 rounded font-bold text-sm tracking-wider transition-all duration-300 whitespace-nowrap bg-[#050505] text-white/60 border border-[#8B0000]/30 hover:border-[#FF0000] hover:text-white">Construction</button>
+              <button type="button" data-filter="Retail" class="case-filter px-4 py-2 rounded font-bold text-sm tracking-wider transition-all duration-300 whitespace-nowrap bg-[#050505] text-white/60 border border-[#8B0000]/30 hover:border-[#FF0000] hover:text-white">Retail</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Case studies grid -->
+      <section class="py-16">
+        <div class="mx-auto max-w-7xl px-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="case-grid">
+            <!-- Cards injected by JS or static fallback -->
+            <article class="case-card group relative overflow-hidden rounded border border-[#8B0000]/30 bg-[#121212] transition-all duration-300 hover:border-[#FF0000] hover:shadow-[0_0_40px_rgba(255,0,0,0.3)]" data-industry="Health">
+              <div class="relative overflow-hidden h-96">
+                <img src="https://images.unsplash.com/photo-1764885449345-d0d6629bf7bf?auto=format&fit=crop&w=800&q=80" alt="Healthcare" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/60 to-transparent opacity-70 group-hover:opacity-90 transition-opacity duration-300"></div>
+                <div class="absolute top-4 left-4"><div class="flex items-center gap-2 rounded bg-[#FF0000]/90 px-3 py-1.5 backdrop-blur-sm"><span class="text-xs font-bold text-white uppercase tracking-wider">Healthcare</span></div></div>
+              </div>
+              <div class="p-6">
+                <h3 class="mb-3 text-xl font-bold text-white uppercase tracking-wider group-hover:text-[#FF0000] transition-colors">Kumbura Healthcare Network</h3>
+                <p class="mb-4 text-sm text-white/60 leading-relaxed">Deployed secure, HIPAA-compliant network infrastructure across 5 facilities with zero-trust architecture.</p>
+                <div class="space-y-2 mb-4">
+                  <div class="flex items-start gap-2"><span class="text-xs font-bold text-[#FF0000] uppercase tracking-wider whitespace-nowrap">Challenge:</span><span class="text-xs text-white/60">Patient data security</span></div>
+                  <div class="flex items-start gap-2"><span class="text-xs font-bold text-[#FF0000] uppercase tracking-wider whitespace-nowrap">Solution:</span><span class="text-xs text-white/60">End-to-end encryption + NDR</span></div>
+                </div>
+                <button type="button" class="view-details-btn flex items-center gap-2 text-sm font-bold text-[#FF0000] uppercase tracking-wider group-hover:gap-3 transition-all duration-300">View Details →</button>
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-br from-white/[0.15] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+            </article>
+
+            <article class="case-card group relative overflow-hidden rounded border border-[#8B0000]/30 bg-[#121212] transition-all duration-300 hover:border-[#FF0000] hover:shadow-[0_0_40px_rgba(255,0,0,0.3)]" data-industry="Construction">
+              <div class="relative overflow-hidden h-72">
+                <img src="https://images.unsplash.com/photo-1723107638858-331404b1a09a?auto=format&fit=crop&w=800&q=80" alt="Construction" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/60 to-transparent opacity-70 group-hover:opacity-90 transition-opacity duration-300"></div>
+                <div class="absolute top-4 left-4"><div class="flex items-center gap-2 rounded bg-[#FF0000]/90 px-3 py-1.5 backdrop-blur-sm"><span class="text-xs font-bold text-white uppercase tracking-wider">Construction</span></div></div>
+              </div>
+              <div class="p-6">
+                <h3 class="mb-3 text-xl font-bold text-white uppercase tracking-wider group-hover:text-[#FF0000] transition-colors">Siridantha Construction Sites</h3>
+                <p class="mb-4 text-sm text-white/60 leading-relaxed">Temporary high-speed network setup for 12 active construction sites with mobile security operations.</p>
+                <div class="space-y-2 mb-4">
+                  <div class="flex items-start gap-2"><span class="text-xs font-bold text-[#FF0000] uppercase tracking-wider whitespace-nowrap">Challenge:</span><span class="text-xs text-white/60">Rapid deployment</span></div>
+                  <div class="flex items-start gap-2"><span class="text-xs font-bold text-[#FF0000] uppercase tracking-wider whitespace-nowrap">Solution:</span><span class="text-xs text-white/60">Modular infrastructure</span></div>
+                </div>
+                <button type="button" class="view-details-btn flex items-center gap-2 text-sm font-bold text-[#FF0000] uppercase tracking-wider group-hover:gap-3 transition-all duration-300">View Details →</button>
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-br from-white/[0.15] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+            </article>
+
+            <article class="case-card group relative overflow-hidden rounded border border-[#8B0000]/30 bg-[#121212] transition-all duration-300 hover:border-[#FF0000] hover:shadow-[0_0_40px_rgba(255,0,0,0.3)]" data-industry="Hospitality">
+              <div class="relative overflow-hidden h-96">
+                <img src="https://images.unsplash.com/photo-1762421028657-347de51e7707?auto=format&fit=crop&w=800&q=80" alt="Hotel" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/60 to-transparent opacity-70 group-hover:opacity-90 transition-opacity duration-300"></div>
+                <div class="absolute top-4 left-4"><div class="flex items-center gap-2 rounded bg-[#FF0000]/90 px-3 py-1.5 backdrop-blur-sm"><span class="text-xs font-bold text-white uppercase tracking-wider">Hospitality</span></div></div>
+              </div>
+              <div class="p-6">
+                <h3 class="mb-3 text-xl font-bold text-white uppercase tracking-wider group-hover:text-[#FF0000] transition-colors">Luxury Hotel Chain Network</h3>
+                <p class="mb-4 text-sm text-white/60 leading-relaxed">Guest WiFi and POS system security for premium hospitality experience with 99.99% uptime guarantee.</p>
+                <div class="space-y-2 mb-4">
+                  <div class="flex items-start gap-2"><span class="text-xs font-bold text-[#FF0000] uppercase tracking-wider whitespace-nowrap">Challenge:</span><span class="text-xs text-white/60">Guest experience + security</span></div>
+                  <div class="flex items-start gap-2"><span class="text-xs font-bold text-[#FF0000] uppercase tracking-wider whitespace-nowrap">Solution:</span><span class="text-xs text-white/60">Segmented networks + monitoring</span></div>
+                </div>
+                <button type="button" class="view-details-btn flex items-center gap-2 text-sm font-bold text-[#FF0000] uppercase tracking-wider group-hover:gap-3 transition-all duration-300">View Details →</button>
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-br from-white/[0.15] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+            </article>
+
+            <article class="case-card group relative overflow-hidden rounded border border-[#8B0000]/30 bg-[#121212] transition-all duration-300 hover:border-[#FF0000] hover:shadow-[0_0_40px_rgba(255,0,0,0.3)]" data-industry="Retail">
+              <div class="relative overflow-hidden h-72">
+                <img src="https://images.unsplash.com/photo-1764795850248-97a5e986b242?auto=format&fit=crop&w=800&q=80" alt="Retail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/60 to-transparent opacity-70 group-hover:opacity-90 transition-opacity duration-300"></div>
+                <div class="absolute top-4 left-4"><div class="flex items-center gap-2 rounded bg-[#FF0000]/90 px-3 py-1.5 backdrop-blur-sm"><span class="text-xs font-bold text-white uppercase tracking-wider">Retail</span></div></div>
+              </div>
+              <div class="p-6">
+                <h3 class="mb-3 text-xl font-bold text-white uppercase tracking-wider group-hover:text-[#FF0000] transition-colors">Retail Chain Expansion</h3>
+                <p class="mb-4 text-sm text-white/60 leading-relaxed">Standardized network and security infrastructure across 50+ retail locations with centralized management.</p>
+                <div class="space-y-2 mb-4">
+                  <div class="flex items-start gap-2"><span class="text-xs font-bold text-[#FF0000] uppercase tracking-wider whitespace-nowrap">Challenge:</span><span class="text-xs text-white/60">Multi-site consistency</span></div>
+                  <div class="flex items-start gap-2"><span class="text-xs font-bold text-[#FF0000] uppercase tracking-wider whitespace-nowrap">Solution:</span><span class="text-xs text-white/60">Centralized MSOC + automation</span></div>
+                </div>
+                <button type="button" class="view-details-btn flex items-center gap-2 text-sm font-bold text-[#FF0000] uppercase tracking-wider group-hover:gap-3 transition-all duration-300">View Details →</button>
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-br from-white/[0.15] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+            </article>
+
+            <article class="case-card group relative overflow-hidden rounded border border-[#8B0000]/30 bg-[#121212] transition-all duration-300 hover:border-[#FF0000] hover:shadow-[0_0_40px_rgba(255,0,0,0.3)]" data-industry="Health">
+              <div class="relative overflow-hidden h-56">
+                <img src="https://images.unsplash.com/photo-1764885449345-d0d6629bf7bf?auto=format&fit=crop&w=800&q=80" alt="Medical" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/60 to-transparent opacity-70 group-hover:opacity-90 transition-opacity duration-300"></div>
+                <div class="absolute top-4 left-4"><div class="flex items-center gap-2 rounded bg-[#FF0000]/90 px-3 py-1.5 backdrop-blur-sm"><span class="text-xs font-bold text-white uppercase tracking-wider">Healthcare</span></div></div>
+              </div>
+              <div class="p-6">
+                <h3 class="mb-3 text-xl font-bold text-white uppercase tracking-wider group-hover:text-[#FF0000] transition-colors">Medical Imaging Network</h3>
+                <p class="mb-4 text-sm text-white/60 leading-relaxed">High-bandwidth infrastructure for real-time medical imaging transmission and archiving.</p>
+                <div class="space-y-2 mb-4">
+                  <div class="flex items-start gap-2"><span class="text-xs font-bold text-[#FF0000] uppercase tracking-wider whitespace-nowrap">Challenge:</span><span class="text-xs text-white/60">Large file transfers</span></div>
+                  <div class="flex items-start gap-2"><span class="text-xs font-bold text-[#FF0000] uppercase tracking-wider whitespace-nowrap">Solution:</span><span class="text-xs text-white/60">10Gbps fiber + QoS</span></div>
+                </div>
+                <button type="button" class="view-details-btn flex items-center gap-2 text-sm font-bold text-[#FF0000] uppercase tracking-wider group-hover:gap-3 transition-all duration-300">View Details →</button>
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-br from-white/[0.15] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+            </article>
+
+            <article class="case-card group relative overflow-hidden rounded border border-[#8B0000]/30 bg-[#121212] transition-all duration-300 hover:border-[#FF0000] hover:shadow-[0_0_40px_rgba(255,0,0,0.3)]" data-industry="Hospitality">
+              <div class="relative overflow-hidden h-56">
+                <img src="https://images.unsplash.com/photo-1762421028657-347de51e7707?auto=format&fit=crop&w=800&q=80" alt="Resort" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/60 to-transparent opacity-70 group-hover:opacity-90 transition-opacity duration-300"></div>
+                <div class="absolute top-4 left-4"><div class="flex items-center gap-2 rounded bg-[#FF0000]/90 px-3 py-1.5 backdrop-blur-sm"><span class="text-xs font-bold text-white uppercase tracking-wider">Hospitality</span></div></div>
+              </div>
+              <div class="p-6">
+                <h3 class="mb-3 text-xl font-bold text-white uppercase tracking-wider group-hover:text-[#FF0000] transition-colors">Resort WiFi Infrastructure</h3>
+                <p class="mb-4 text-sm text-white/60 leading-relaxed">Outdoor wireless coverage across 20-acre resort property with seamless roaming.</p>
+                <div class="space-y-2 mb-4">
+                  <div class="flex items-start gap-2"><span class="text-xs font-bold text-[#FF0000] uppercase tracking-wider whitespace-nowrap">Challenge:</span><span class="text-xs text-white/60">Outdoor coverage</span></div>
+                  <div class="flex items-start gap-2"><span class="text-xs font-bold text-[#FF0000] uppercase tracking-wider whitespace-nowrap">Solution:</span><span class="text-xs text-white/60">Weather-resistant APs + mesh</span></div>
+                </div>
+                <button type="button" class="view-details-btn flex items-center gap-2 text-sm font-bold text-[#FF0000] uppercase tracking-wider group-hover:gap-3 transition-all duration-300">View Details →</button>
+              </div>
+              <div class="absolute inset-0 bg-gradient-to-br from-white/[0.15] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-[#8B0000]/30 bg-[#121212] py-12">
+      <div class="mx-auto max-w-7xl px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <div class="h-6 w-6 rounded-full border-2 border-[#FF0000] flex items-center justify-center text-[10px] font-bold text-[#FF0000]">EN</div>
+              <span class="font-black tracking-wider text-white uppercase">Element Networks</span>
+            </div>
+            <p class="text-sm text-white/60">Elite infrastructure. Zero-trust security.</p>
+          </div>
+          <div><h4 class="font-bold text-white mb-4 uppercase tracking-wider">Company</h4><ul class="space-y-2 text-sm text-white/60"><li><a href="about.html" class="hover:text-[#FF0000] transition-colors">About Us</a></li><li><a href="services.html" class="hover:text-[#FF0000] transition-colors">Services</a></li><li><a href="case-studies.html" class="hover:text-[#FF0000] transition-colors">Case Studies</a></li></ul></div>
+          <div><h4 class="font-bold text-white mb-4 uppercase tracking-wider">Services</h4><ul class="space-y-2 text-sm text-white/60"><li>Network Services</li><li>Cyber Security</li><li>Structured Cabling</li></ul></div>
+          <div><h4 class="font-bold text-white mb-4 uppercase tracking-wider">Contact</h4><ul class="space-y-2 text-sm text-white/60"><li><a href="mailto:info@element-networks.com" class="hover:text-[#FF0000] transition-colors">info@element-networks.com</a></li><li>025 22</li></ul></div>
+        </div>
+        <div class="mt-12 pt-8 border-t border-[#8B0000]/30 text-center"><p class="text-sm text-white/40">© 2026 Element Networks. All rights reserved.</p></div>
+      </div>
+    </footer>
+
+    <!-- Case details popup -->
+    <div id="case-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm" aria-hidden="true">
+      <div class="modal-overlay absolute inset-0" aria-label="Close"></div>
+      <div class="relative rounded-lg border-2 border-[#8B0000]/50 bg-[#121212] max-w-2xl w-full max-h-[90vh] overflow-hidden shadow-[0_0_60px_rgba(255,0,0,0.2)]">
+        <button type="button" id="modal-close" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full border border-[#8B0000]/50 bg-[#050505] text-white/80 hover:text-white hover:border-[#FF0000] hover:bg-[#FF0000]/20 transition-all duration-300 flex items-center justify-center text-2xl leading-none" aria-label="Close">&times;</button>
+        <div class="relative h-56 md:h-64 overflow-hidden">
+          <img id="modal-image" src="" alt="" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent"></div>
+          <div class="absolute top-4 left-4">
+            <span id="modal-tag" class="inline-flex items-center gap-2 rounded bg-[#FF0000]/90 px-3 py-1.5 text-xs font-bold text-white uppercase tracking-wider"></span>
+          </div>
+        </div>
+        <div class="p-6 overflow-y-auto max-h-[50vh]">
+          <h3 id="modal-title" class="mb-4 text-2xl font-bold text-white uppercase tracking-wider"></h3>
+          <p id="modal-description" class="mb-6 text-white/70 leading-relaxed"></p>
+          <div class="space-y-3">
+            <div class="flex items-start gap-2">
+              <span class="text-sm font-bold text-[#FF0000] uppercase tracking-wider whitespace-nowrap">Challenge:</span>
+              <span id="modal-challenge" class="text-sm text-white/70"></span>
+            </div>
+            <div class="flex items-start gap-2">
+              <span class="text-sm font-bold text-[#FF0000] uppercase tracking-wider whitespace-nowrap">Solution:</span>
+              <span id="modal-solution" class="text-sm text-white/70"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        var buttons = document.querySelectorAll('.case-filter');
+        var cards = document.querySelectorAll('.case-card');
+        function setActive(btn) {
+          buttons.forEach(function (b) {
+            b.classList.remove('bg-[#FF0000]', 'text-white', 'shadow-[0_0_20px_rgba(255,0,0,0.5)]');
+            b.classList.add('bg-[#050505]', 'text-white/60', 'border', 'border-[#8B0000]/30');
+          });
+          btn.classList.remove('bg-[#050505]', 'text-white/60', 'border', 'border-[#8B0000]/30');
+          btn.classList.add('bg-[#FF0000]', 'text-white', 'shadow-[0_0_20px_rgba(255,0,0,0.5)]');
+        }
+        function filter(industry) {
+          cards.forEach(function (card) {
+            var show = industry === 'All' || card.getAttribute('data-industry') === industry;
+            card.style.display = show ? '' : 'none';
+          });
+        }
+        buttons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var filterVal = this.getAttribute('data-filter');
+            setActive(this);
+            filter(filterVal);
+          });
+        });
+
+        var modal = document.getElementById('case-modal');
+        var modalClose = document.getElementById('modal-close');
+        var overlay = modal && modal.querySelector('.modal-overlay');
+        var modalImage = document.getElementById('modal-image');
+        var modalTag = document.getElementById('modal-tag');
+        var modalTitle = document.getElementById('modal-title');
+        var modalDescription = document.getElementById('modal-description');
+        var modalChallenge = document.getElementById('modal-challenge');
+        var modalSolution = document.getElementById('modal-solution');
+
+        function openModal(card) {
+          var img = card.querySelector('img');
+          var tagEl = card.querySelector('.absolute.top-4.left-4 span');
+          var titleEl = card.querySelector('.p-6 h3');
+          var descEl = card.querySelector('.p-6 > p');
+          var rows = card.querySelectorAll('.p-6 .flex.items-start.gap-2');
+          if (img) modalImage.src = img.src;
+          if (img) modalImage.alt = img.alt || '';
+          if (tagEl) modalTag.textContent = tagEl.textContent.trim();
+          if (titleEl) modalTitle.textContent = titleEl.textContent.trim();
+          if (descEl) modalDescription.textContent = descEl.textContent.trim();
+          if (rows.length >= 2) {
+            modalChallenge.textContent = rows[0].lastElementChild ? rows[0].lastElementChild.textContent.trim() : '';
+            modalSolution.textContent = rows[1].lastElementChild ? rows[1].lastElementChild.textContent.trim() : '';
+          }
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+          modal.setAttribute('aria-hidden', 'false');
+          document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+          if (!modal) return;
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+          modal.setAttribute('aria-hidden', 'true');
+          document.body.style.overflow = '';
+        }
+
+        document.querySelectorAll('.view-details-btn').forEach(function (btn) {
+          btn.addEventListener('click', function (e) {
+            e.preventDefault();
+            var card = this.closest('.case-card');
+            if (card) openModal(card);
+          });
+        });
+        if (modalClose) modalClose.addEventListener('click', closeModal);
+        if (overlay) overlay.addEventListener('click', closeModal);
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) closeModal();
+        });
+      })();
+    </script>
+  </body>
+</html>

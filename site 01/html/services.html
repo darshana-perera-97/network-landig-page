@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services – Element Networks</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-white">
+    <!-- Shared Header -->
+    <header class="bg-white border-b border-gray-100 sticky top-0 z-50 shadow-sm">
+      <nav class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <a href="index.html" class="flex items-center">
+            <div class="text-2xl tracking-tight text-slate-800">
+              Element <span class="text-slate-400">Networks</span>
+            </div>
+          </a>
+          <div class="hidden md:flex items-center space-x-8">
+            <a
+              href="about.html"
+              class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+              >About</a
+            >
+            <a
+              href="services.html"
+              class="text-sm text-slate-800"
+              >Services</a
+            >
+            <a
+              href="case-studies.html"
+              class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+              >Case Studies</a
+            >
+            <a
+              href="contact.html"
+              class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+              >Contact</a
+            >
+            <a
+              href="contact.html"
+              class="px-6 py-2.5 bg-slate-800 text-white text-sm rounded-lg hover:bg-slate-700 transition-colors shadow-sm"
+              >Get a Quote</a
+            >
+          </div>
+          <button
+            id="mobile-menu-toggle"
+            class="md:hidden p-2 text-slate-600 hover:text-slate-800"
+            aria-label="Toggle navigation"
+          >
+            <span id="mobile-menu-icon-open">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </span>
+            <span id="mobile-menu-icon-close" class="hidden">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M6 18L18 6M6 6l12 12"
+                />
+              </svg>
+            </span>
+          </button>
+        </div>
+        <div
+          id="mobile-menu"
+          class="md:hidden py-4 border-t border-gray-100 hidden"
+        >
+          <div class="flex flex-col space-y-4">
+            <a
+              href="about.html"
+              class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+              >About</a
+            >
+            <a
+              href="services.html"
+              class="text-sm text-slate-800"
+              >Services</a
+            >
+            <a
+              href="case-studies.html"
+              class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+              >Case Studies</a
+            >
+            <a
+              href="contact.html"
+              class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+              >Contact</a
+            >
+            <a
+              href="contact.html"
+              class="px-6 py-2.5 bg-slate-800 text-white text-sm rounded-lg hover:bg-slate-700 transition-colors shadow-sm text-center"
+              >Get a Quote</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="bg-gradient-to-b from-slate-50 to-white py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="flex flex-col items-center text-center">
+            <h1 class="text-5xl lg:text-6xl text-slate-900 mb-6 tracking-tight max-w-4xl">
+              Our Services
+            </h1>
+            <p class="text-lg text-slate-500 max-w-2xl leading-relaxed">
+              Comprehensive network solutions tailored to your business needs. From
+              infrastructure design to managed security, we've got you covered.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Network Services -->
+      <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="mb-12">
+            <h2 class="text-3xl lg:text-4xl text-slate-900 mb-4 tracking-tight">
+              Network Services
+            </h2>
+            <p class="text-slate-600 leading-relaxed max-w-3xl">
+              Element Networks has been designing, deploying, maintaining and
+              supporting network infrastructure for a number of private and public
+              sector industries.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div
+              class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow"
+            >
+              <div class="mb-4">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center text-xs font-medium"
+                >
+                  LAN
+                </div>
+              </div>
+              <h3 class="text-xl text-slate-900 mb-3">
+                Local Area Networks (LAN)
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                Small networks to very large enterprise/campus networks supporting
+                high performance, high capacity, resilient connectivity for all
+                applications ensuring the integrity and security of the data
+                carried.
+              </p>
+              <button class="text-sm text-slate-700 hover:text-slate-900 flex items-center group">
+                Read More
+                <span
+                  class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform"
+                  aria-hidden="true"
+                >
+                  →
+                </span>
+              </button>
+            </div>
+
+            <div
+              class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow"
+            >
+              <div class="mb-4">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center text-xs font-medium"
+                >
+                  WiFi
+                </div>
+              </div>
+              <h3 class="text-xl text-slate-900 mb-3">WiFi Networks (WLAN)</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                Small to very large wireless networks, supporting few remote users,
+                to thousands of users within a busy campus environment.
+              </p>
+              <button class="text-sm text-slate-700 hover:text-slate-900 flex items-center group">
+                Read More
+                <span
+                  class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform"
+                  aria-hidden="true"
+                >
+                  →
+                </span>
+              </button>
+            </div>
+
+            <div
+              class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow"
+            >
+              <div class="mb-4">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center text-xs font-medium"
+                >
+                  WAN
+                </div>
+              </div>
+              <h3 class="text-xl text-slate-900 mb-3">
+                Wide Area Networks (WAN)
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                Cost effective, secure solutions to maximize your connectivity,
+                reducing costs, increasing performance and security whether you
+                wish to interconnect a couple of sites to a world-wide network.
+              </p>
+              <button class="text-sm text-slate-700 hover:text-slate-900 flex items-center group">
+                Read More
+                <span
+                  class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform"
+                  aria-hidden="true"
+                >
+                  →
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Assessment & Planning -->
+      <section class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div>
+              <h2 class="text-3xl lg:text-4xl text-slate-900 mb-6 tracking-tight">
+                Assessment &amp; Planning
+              </h2>
+              <p class="text-slate-600 leading-relaxed mb-6">
+                Element Networks specializes in comprehensive network assessment,
+                design, and network implementation. We design, install, commission
+                and support networks with our experienced and accredited
+                professional services teams.
+              </p>
+              <p class="text-slate-600 leading-relaxed">
+                Our ethos is to provide dedicated technical and after sales support
+                to our customers, during and after a project implementation.
+              </p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100">
+              <h3 class="text-xl text-slate-900 mb-6">
+                Professional Services
+              </h3>
+              <div class="space-y-3">
+                <div class="flex items-start space-x-3">
+                  <div
+                    class="w-5 h-5 rounded-full border border-slate-300 flex items-center justify-center mt-0.5"
+                  >
+                    <span class="w-2 h-2 bg-slate-700 rounded-full"></span>
+                  </div>
+                  <p class="text-sm text-slate-600">
+                    Project planning and best-practice deployment strategies
+                  </p>
+                </div>
+                <div class="flex items-start space-x-3">
+                  <div
+                    class="w-5 h-5 rounded-full border border-slate-300 flex items-center justify-center mt-0.5"
+                  >
+                    <span class="w-2 h-2 bg-slate-700 rounded-full"></span>
+                  </div>
+                  <p class="text-sm text-slate-600">
+                    Design, implementation and commissioning
+                  </p>
+                </div>
+                <div class="flex items-start space-x-3">
+                  <div
+                    class="w-5 h-5 rounded-full border border-slate-300 flex items-center justify-center mt-0.5"
+                  >
+                    <span class="w-2 h-2 bg-slate-700 rounded-full"></span>
+                  </div>
+                  <p class="text-sm text-slate-600">WiFi and LAN surveys</p>
+                </div>
+                <div class="flex items-start space-x-3">
+                  <div
+                    class="w-5 h-5 rounded-full border border-slate-300 flex items-center justify-center mt-0.5"
+                  >
+                    <span class="w-2 h-2 bg-slate-700 rounded-full"></span>
+                  </div>
+                  <p class="text-sm text-slate-600">
+                    Network installation and configuration
+                  </p>
+                </div>
+                <div class="flex items-start space-x-3">
+                  <div
+                    class="w-5 h-5 rounded-full border border-slate-300 flex items-center justify-center mt-0.5"
+                  >
+                    <span class="w-2 h-2 bg-slate-700 rounded-full"></span>
+                  </div>
+                  <p class="text-sm text-slate-600">Network and security audits</p>
+                </div>
+                <div class="flex items-start space-x-3">
+                  <div
+                    class="w-5 h-5 rounded-full border border-slate-300 flex items-center justify-center mt-0.5"
+                  >
+                    <span class="w-2 h-2 bg-slate-700 rounded-full"></span>
+                  </div>
+                  <p class="text-sm text-slate-600">Project Management</p>
+                </div>
+                <div class="flex items-start space-x-3">
+                  <div
+                    class="w-5 h-5 rounded-full border border-slate-300 flex items-center justify-center mt-0.5"
+                  >
+                    <span class="w-2 h-2 bg-slate-700 rounded-full"></span>
+                  </div>
+                  <p class="text-sm text-slate-600">
+                    Cyber Security Vulnerability Risk Assessments
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Specialized Services Grid -->
+      <section class="py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div
+              class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow"
+            >
+              <div class="mb-4">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center text-xs font-medium"
+                >
+                  NDR
+                </div>
+              </div>
+              <h3 class="text-xl text-slate-900 mb-3">
+                Network Detection &amp; Response (NDR)
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                Detect, investigate, and neutralize threats across your network
+                before they cause damage. Element Networks delivers next-generation
+                visibility and response capabilities through partnerships with
+                leading NDR vendors to strengthen threat detection, containment,
+                and remediation.
+              </p>
+              <button class="text-sm text-slate-700 hover:text-slate-900 flex items-center group">
+                Read More
+                <span
+                  class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform"
+                  aria-hidden="true"
+                >
+                  →
+                </span>
+              </button>
+            </div>
+
+            <div
+              class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow"
+            >
+              <div class="mb-4">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center text-xs font-medium"
+                >
+                  Cab
+                </div>
+              </div>
+              <h3 class="text-xl text-slate-900 mb-3">
+                Expert Cabling Infrastructure
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                A reliable and high-performance network starts with the right
+                infrastructure. We cover all aspects of designing, implementing and
+                supporting network infrastructure, from comprehensive site
+                surveys/audits and recommendation plans, to cabinet and access
+                point installations, including comprehensive testing.
+              </p>
+              <button class="text-sm text-slate-700 hover:text-slate-900 flex items-center group">
+                Read More
+                <span
+                  class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform"
+                  aria-hidden="true"
+                >
+                  →
+                </span>
+              </button>
+            </div>
+
+            <div
+              class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow"
+            >
+              <div class="mb-4">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center text-xs font-medium"
+                >
+                  Des
+                </div>
+              </div>
+              <h3 class="text-xl text-slate-900 mb-3">Customized Design</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                At Element Networks, we understand that one size doesn't fit all
+                when it comes to network and security solutions. Our expert team
+                collaborates closely with clients to capture their requirements and
+                translate them into high functioning &quot;Next Gen&quot; secure
+                networks.
+              </p>
+              <button class="text-sm text-slate-700 hover:text-slate-900 flex items-center group">
+                Read More
+                <span
+                  class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform"
+                  aria-hidden="true"
+                >
+                  →
+                </span>
+              </button>
+            </div>
+
+            <div
+              class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow"
+            >
+              <div class="mb-4">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center text-xs font-medium"
+                >
+                  RF
+                </div>
+              </div>
+              <h3 class="text-xl text-slate-900 mb-3">Wireless Networking</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                We're at the forefront of wireless networking solutions,
+                revolutionizing connectivity for businesses of all sizes. Whether
+                you require seamless indoor coverage or expansive outdoor
+                connectivity, our team delivers tailored solutions that prioritize
+                reliability, security, and performance.
+              </p>
+              <button class="text-sm text-slate-700 hover:text-slate-900 flex items-center group">
+                Read More
+                <span
+                  class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform"
+                  aria-hidden="true"
+                >
+                  →
+                </span>
+              </button>
+            </div>
+
+            <div
+              class="bg-white p-8 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow"
+            >
+              <div class="mb-4">
+                <div
+                  class="w-8 h-8 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center text-xs font-medium"
+                >
+                  Sec
+                </div>
+              </div>
+              <h3 class="text-xl text-slate-900 mb-3">Network Security</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                Robust network security solutions that safeguard the integrity and
+                confidentiality of data across enterprise networks. We offer
+                advanced technologies including firewalls, intrusion detection and
+                prevention systems (IDPS), and secure access controls, tailored to
+                meet unique organizational needs.
+              </p>
+              <button class="text-sm text-slate-700 hover:text-slate-900 flex items-center group">
+                Read More
+                <span
+                  class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform"
+                  aria-hidden="true"
+                >
+                  →
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+          <h2 class="text-3xl lg:text-4xl text-slate-900 mb-4 tracking-tight">
+            Ready to Get Started?
+          </h2>
+          <p class="text-lg text-slate-500 mb-8 max-w-2xl mx-auto">
+            Let's discuss how our services can transform your network
+            infrastructure and security posture.
+          </p>
+          <a
+            href="contact.html"
+            class="inline-flex items-center px-8 py-3.5 bg-slate-800 text-white rounded-lg hover:bg-slate-700 transition-colors shadow-md hover:shadow-lg"
+          >
+            Contact Us Today
+            <span class="ml-2 w-5 h-5" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer (simplified copy of index) -->
+    <footer class="bg-white border-t border-gray-100 mt-20">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+          <div>
+            <div class="text-xl tracking-tight text-slate-800 mb-4">
+              Element <span class="text-slate-400">Networks</span>
+            </div>
+            <p class="text-sm text-slate-500 leading-relaxed">
+              Delivering transformational network, wireless, and security
+              solutions to organizations across the island.
+            </p>
+          </div>
+          <div>
+            <h3 class="text-sm text-slate-800 mb-4">Quick Links</h3>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="about.html"
+                  class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html"
+                  class="text-sm text-slate-800"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a
+                  href="case-studies.html"
+                  class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+                  >Case Studies</a
+                >
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="text-sm text-slate-500 hover:text-slate-800 transition-colors"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-sm text-slate-800 mb-4">Contact Us</h3>
+            <div class="space-y-3">
+              <div class="flex items-center space-x-2 text-sm text-slate-500">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-4 w-4"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                  />
+                </svg>
+                <a
+                  href="mailto:info@element-networks.com"
+                  class="hover:text-slate-800 transition-colors"
+                  >info@element-networks.com</a
+                >
+              </div>
+              <div class="flex items-center space-x-2 text-sm text-slate-500">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-4 w-4"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 5a2 2 0 012-2h2.28a1 1 0 01.95.68l1.1 3.3a1 1 0 01-.27 1.02L8.09 9.91a11.05 11.05 0 005 5l1.9-1.02a1 1 0 011.02-.27l3.3 1.1a1 1 0 01.68.95V19a2 2 0 01-2 2h-1C9.16 21 3 14.84 3 7V6a1 1 0 011-1z"
+                  />
+                </svg>
+                <a
+                  href="tel:02522"
+                  class="hover:text-slate-800 transition-colors"
+                  >025 22</a
+                >
+              </div>
+              <div class="flex space-x-3 mt-4">
+                <a
+                  href="#"
+                  class="text-slate-400 hover:text-slate-800 transition-colors text-sm"
+                  aria-label="LinkedIn"
+                  >in</a
+                >
+                <a
+                  href="#"
+                  class="text-slate-400 hover:text-slate-800 transition-colors text-sm"
+                  aria-label="Twitter"
+                  >tw</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pt-8 border-t border-gray-100">
+          <p class="text-sm text-slate-400 text-center">
+            © 2026 Element Networks. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('mobile-menu-icon-open');
+      const iconClose = document.getElementById('mobile-menu-icon-close');
+
+      if (mobileToggle && mobileMenu && iconOpen && iconClose) {
+        mobileToggle.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden', !isHidden);
+          iconOpen.classList.toggle('hidden', !isHidden);
+          iconClose.classList.toggle('hidden', isHidden);
+        });
+
+        mobileMenu.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            iconOpen.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+          });
+        });
+      }
+    </script>
+  </body>
+</html>
