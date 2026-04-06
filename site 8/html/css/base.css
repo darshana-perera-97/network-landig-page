@@ -1,0 +1,68 @@
+/*
+ * Icons: Lucide (https://lucide.dev) — MIT, ~1k icons.
+ * Each page loads `lucide.min.js` from unpkg; `js/app.js` runs `lucide.createIcons()` on DOMContentLoaded.
+ * Markup: <i data-lucide="icon-name" class="h-5 w-5"> plus optional Tailwind text-* for stroke color.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Lucide: <i data-lucide> becomes <svg class="lucide"> — keep visible sizing & stroke */
+[data-lucide],
+svg.lucide {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+svg.lucide {
+  stroke: currentColor;
+  fill: none;
+}
+
+[data-hero-carousel] [data-carousel-slide] {
+  filter: drop-shadow(0 0 20px rgba(255, 255, 255, 1)) drop-shadow(0 0 48px rgba(255, 255, 255, 0.92))
+    drop-shadow(0 0 88px rgba(255, 255, 255, 0.72)) drop-shadow(0 0 120px rgba(255, 255, 255, 0.48));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-carousel-slide] {
+    transition-duration: 0ms !important;
+  }
+}
+
+/* Page load / scroll-in motion (toggle classes via app.js) */
+.page-load-animate {
+  opacity: 0;
+  transform: translate3d(0, 1.25rem, 0);
+  transition:
+    opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--page-load-delay, 0s);
+  will-change: opacity, transform;
+}
+
+.page-load-animate.page-load-animate-active {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-load-animate {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+}

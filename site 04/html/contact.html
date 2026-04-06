@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — Element Networks</title>
+    <meta name="description" content="Contact Element Networks to discuss network and security projects." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              accent: "#c0ff6b",
+              "accent-hover": "#b0ef5b",
+              muted: "#656565",
+              border: "#d5d5d5",
+              surface: "#f8f8f8",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="min-h-screen bg-white text-black antialiased">
+    <nav class="fixed top-0 left-0 right-0 z-50 border-b border-border bg-white/95 backdrop-blur-sm" aria-label="Primary">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+        <a href="index.html" class="flex items-center gap-2">
+          <span class="h-8 w-8 rounded-sm bg-accent" aria-hidden="true"></span>
+          <span class="text-xl text-black">Element Networks</span>
+        </a>
+        <div class="hidden items-center gap-8 md:flex">
+          <a href="about.html" class="text-muted transition-colors hover:text-black">About</a>
+          <a href="services.html" class="text-muted transition-colors hover:text-black">Services</a>
+          <a href="contact.html" class="font-medium text-black" aria-current="page">Contact</a>
+        </div>
+        <div class="flex items-center gap-3">
+          <button
+            type="button"
+            class="inline-flex items-center justify-center rounded-sm border border-border px-3 py-2 text-muted md:hidden"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            id="nav-toggle"
+          >
+            <span class="sr-only">Open menu</span>
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+          <a href="contact.html" class="hidden rounded-sm bg-accent px-6 py-2 text-black transition-colors hover:bg-accent-hover md:inline-block">Get Started</a>
+        </div>
+      </div>
+      <div id="mobile-menu" class="hidden border-t border-border bg-white px-6 py-4 md:hidden" hidden>
+        <div class="flex flex-col gap-4 text-muted">
+          <a href="about.html" class="transition-colors hover:text-black">About</a>
+          <a href="services.html" class="transition-colors hover:text-black">Services</a>
+          <a href="contact.html" class="font-medium text-black">Contact</a>
+          <a href="contact.html" class="inline-block w-fit rounded-sm bg-accent px-6 py-2 text-black transition-colors hover:bg-accent-hover">Get Started</a>
+        </div>
+      </div>
+    </nav>
+
+    <header class="border-b border-border bg-surface px-6 pb-12 pt-28">
+      <div class="mx-auto max-w-7xl">
+        <p class="mb-2 text-sm font-medium uppercase tracking-wide text-muted">Get in touch</p>
+        <h1 class="text-4xl text-black md:text-5xl">Contact Element Networks</h1>
+        <p class="mt-4 max-w-2xl text-lg text-muted">
+          Share a few details and we will respond as soon as we can. For urgent operational issues, please reference your service agreement.
+        </p>
+      </div>
+    </header>
+
+    <section class="px-6 py-16">
+      <div class="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:gap-16">
+        <div>
+          <h2 class="mb-6 text-2xl font-medium text-black">Send a message</h2>
+          <form id="contact-form" class="space-y-5" novalidate>
+            <div>
+              <label for="name" class="mb-1.5 block text-sm font-medium text-black">Name</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+                class="w-full rounded-sm border border-border bg-white px-4 py-2.5 text-black outline-none ring-accent/30 transition-shadow focus:ring-2"
+              />
+            </div>
+            <div>
+              <label for="email" class="mb-1.5 block text-sm font-medium text-black">Work email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+                class="w-full rounded-sm border border-border bg-white px-4 py-2.5 text-black outline-none ring-accent/30 transition-shadow focus:ring-2"
+              />
+            </div>
+            <div>
+              <label for="company" class="mb-1.5 block text-sm font-medium text-black">Organisation</label>
+              <input
+                id="company"
+                name="company"
+                type="text"
+                autocomplete="organization"
+                class="w-full rounded-sm border border-border bg-white px-4 py-2.5 text-black outline-none ring-accent/30 transition-shadow focus:ring-2"
+              />
+            </div>
+            <div>
+              <label for="message" class="mb-1.5 block text-sm font-medium text-black">How can we help?</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+                class="w-full resize-y rounded-sm border border-border bg-white px-4 py-2.5 text-black outline-none ring-accent/30 transition-shadow focus:ring-2"
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="w-full rounded-sm bg-accent px-8 py-3 font-medium text-black transition-colors hover:bg-accent-hover sm:w-auto"
+            >
+              Submit enquiry
+            </button>
+            <p id="form-status" class="hidden text-sm text-muted" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="lg:pt-2">
+          <div class="rounded-sm border border-border bg-surface p-8">
+            <h2 class="mb-4 text-xl font-medium text-black">Office</h2>
+            <p class="mb-6 leading-relaxed text-muted">
+              Element Networks supports clients across the island. Use the form for new enquiries; existing customers should use the contact channel in their managed services agreement.
+            </p>
+            <dl class="space-y-4 text-muted">
+              <div>
+                <dt class="text-sm font-medium text-black">General enquiries</dt>
+                <dd><a href="mailto:hello@elementnetworks.example" class="underline decoration-border underline-offset-2 hover:text-black">hello@elementnetworks.example</a></dd>
+              </div>
+              <div>
+                <dt class="text-sm font-medium text-black">Business hours</dt>
+                <dd>Monday–Friday, 9:00–17:30</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="mt-8 rounded-sm border border-border p-8">
+            <h3 class="mb-2 text-lg font-medium text-black">Prefer a call?</h3>
+            <p class="mb-4 text-muted">Tell us your preferred time window in the message and we will aim to match it.</p>
+            <a href="services.html" class="inline-flex items-center gap-2 text-black transition-all hover:gap-3">
+              Review services first <span class="text-accent">→</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="bg-accent px-6 py-20">
+      <div class="mx-auto max-w-4xl text-center">
+        <h2 class="mb-6 text-3xl text-black md:text-4xl">Ready to Transform Your Network Infrastructure?</h2>
+        <p class="mb-8 text-xl text-black/80">
+          Let's discuss how we can help secure and optimize your business connectivity
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <button
+            type="button"
+            id="scroll-to-form"
+            class="rounded-sm bg-black px-8 py-3 text-white transition-colors hover:bg-muted"
+          >
+            Contact Us Today
+          </button>
+          <button
+            type="button"
+            class="rounded-sm border-2 border-black px-8 py-3 text-black transition-colors hover:bg-black hover:text-white"
+          >
+            View Case Studies
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-black px-6 py-12 text-white">
+      <div class="mx-auto max-w-7xl">
+        <div class="mb-8 grid gap-8 md:grid-cols-4">
+          <div>
+            <div class="mb-4 flex items-center gap-2">
+              <span class="h-8 w-8 rounded-sm bg-accent" aria-hidden="true"></span>
+              <span class="text-xl">Element Networks</span>
+            </div>
+            <p class="text-[#d5d5d5]">Transformational network and security solutions island wide.</p>
+          </div>
+          <div>
+            <h4 class="mb-4 font-medium">Services</h4>
+            <ul class="space-y-2 text-[#d5d5d5]">
+              <li><a href="services.html" class="transition-colors hover:text-accent">Network Services</a></li>
+              <li><a href="services.html" class="transition-colors hover:text-accent">Wireless Networking</a></li>
+              <li><a href="services.html" class="transition-colors hover:text-accent">Network Security</a></li>
+              <li><a href="services.html" class="transition-colors hover:text-accent">Cabling Infrastructure</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="mb-4 font-medium">Company</h4>
+            <ul class="space-y-2 text-[#d5d5d5]">
+              <li><a href="about.html" class="transition-colors hover:text-accent">About Us</a></li>
+              <li><a href="#" class="transition-colors hover:text-accent">Case Studies</a></li>
+              <li><a href="#" class="transition-colors hover:text-accent">Careers</a></li>
+              <li><a href="contact.html" class="transition-colors hover:text-accent">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="mb-4 font-medium">Industries</h4>
+            <ul class="space-y-2 text-[#d5d5d5]">
+              <li>Healthcare</li>
+              <li>Hospitality</li>
+              <li>Education</li>
+              <li>Enterprise</li>
+            </ul>
+          </div>
+        </div>
+        <div class="border-t border-muted pt-8 text-center text-[#d5d5d5]">
+          <p>© 2026 Element Networks. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

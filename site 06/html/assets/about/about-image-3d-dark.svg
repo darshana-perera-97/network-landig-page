@@ -1,0 +1,52 @@
+<svg width="1200" height="960" viewBox="0 0 1200 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="100" y1="40" x2="1080" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1426"/>
+      <stop offset="1" stop-color="#101B31"/>
+    </linearGradient>
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3D4F75"/>
+      <stop offset="1" stop-color="#2F3F61"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2A3654"/>
+      <stop offset="1" stop-color="#1D2740"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F49A3D"/>
+      <stop offset="1" stop-color="#F2831D"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="960" rx="48" fill="url(#bg)"/>
+
+  <ellipse cx="600" cy="770" rx="370" ry="66" fill="#24304D" fill-opacity="0.9"/>
+
+  <g filter="url(#shadow)">
+    <polygon points="600,250 760,340 600,430 440,340" fill="url(#cubeTop)"/>
+    <polygon points="440,340 600,430 600,625 440,530" fill="url(#cubeLeft)"/>
+    <polygon points="760,340 600,430 600,625 760,530" fill="url(#cubeRight)"/>
+  </g>
+
+  <g opacity="0.95" filter="url(#shadow)">
+    <polygon points="370,390 490,458 370,526 250,458" fill="url(#cubeTop)"/>
+    <polygon points="250,458 370,526 370,662 250,594" fill="url(#cubeLeft)"/>
+    <polygon points="490,458 370,526 370,662 490,594" fill="url(#cubeRight)"/>
+  </g>
+
+  <g opacity="0.95" filter="url(#shadow)">
+    <polygon points="830,390 950,458 830,526 710,458" fill="url(#cubeTop)"/>
+    <polygon points="710,458 830,526 830,662 710,594" fill="url(#cubeLeft)"/>
+    <polygon points="950,458 830,526 830,662 950,594" fill="url(#cubeRight)"/>
+  </g>
+
+  <path d="M370 560C430 525 540 525 600 560" stroke="#9BAACB" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+  <path d="M600 560C660 525 770 525 830 560" stroke="#9BAACB" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+
+  <circle cx="370" cy="560" r="11" fill="#9BAACB"/>
+  <circle cx="600" cy="560" r="11" fill="#F2831D"/>
+  <circle cx="830" cy="560" r="11" fill="#9BAACB"/>
+</svg>

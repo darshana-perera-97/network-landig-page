@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Element Network - Contact</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="bg-black text-[#d5d5d5]">
+  <header class="fixed top-0 left-0 right-0 z-50 bg-black/95 backdrop-blur-sm border-b border-[#656565]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="./index.html" class="text-2xl font-bold"><span class="text-[#c0ff6b]">Element</span><span class="ml-1 text-[#d5d5d5]">Network</span></a>
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="./index.html" class="hover:text-[#c0ff6b]">Home</a><a href="./services.html" class="hover:text-[#c0ff6b]">Services</a><a href="./about.html" class="hover:text-[#c0ff6b]">About</a><a href="./portfolio.html" class="hover:text-[#c0ff6b]">Portfolio</a><a href="./contact.html" class="text-[#c0ff6b]">Contact</a>
+        </nav>
+        <a href="./contact.html" class="hidden md:block bg-[#c0ff6b] text-black px-6 py-2 rounded-lg hover:bg-[#a8e055]">Get Started</a>
+        <button id="mobile-menu-btn" class="md:hidden text-[#d5d5d5] text-xl" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-black border-t border-[#656565]">
+      <nav class="flex flex-col px-4 py-4 space-y-3">
+        <a href="./index.html">Home</a><a href="./services.html">Services</a><a href="./about.html">About</a><a href="./portfolio.html">Portfolio</a><a href="./contact.html" class="text-[#c0ff6b]">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="pt-16">
+    <section class="py-20 bg-gradient-to-b from-[#656565]/20 to-black text-center">
+      <h1 class="text-5xl md:text-6xl font-bold">Get in <span class="text-[#c0ff6b]">Touch</span></h1>
+      <p class="text-xl max-w-3xl mx-auto mt-6 px-4">Ready to transform your IT infrastructure? Let's start a conversation.</p>
+    </section>
+
+    <section class="py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div>
+          <h2 class="text-3xl font-bold mb-6">Contact <span class="text-[#c0ff6b]">Information</span></h2>
+          <div class="space-y-4">
+            <div class="card-fade rounded-lg p-5"><p class="font-bold">Address</p><p>123 Network Street, Tech City, TC 12345</p></div>
+            <div class="card-fade rounded-lg p-5"><p class="font-bold">Phone</p><p>+1 (555) 123-4567</p></div>
+            <div class="card-fade rounded-lg p-5"><p class="font-bold">Email</p><p>info@elementnetwork.com</p></div>
+          </div>
+        </div>
+        <div class="card-fade rounded-lg p-8">
+          <h2 class="text-3xl font-bold mb-6">Send us a <span class="text-[#c0ff6b]">Message</span></h2>
+          <form id="contact-form" class="space-y-4">
+            <input required name="name" placeholder="Full Name *" class="w-full bg-black border border-[#656565] rounded-lg px-4 py-3" />
+            <input required type="email" name="email" placeholder="Email Address *" class="w-full bg-black border border-[#656565] rounded-lg px-4 py-3" />
+            <input name="phone" placeholder="Phone Number" class="w-full bg-black border border-[#656565] rounded-lg px-4 py-3" />
+            <input name="company" placeholder="Company Name" class="w-full bg-black border border-[#656565] rounded-lg px-4 py-3" />
+            <select name="service" class="w-full bg-black border border-[#656565] rounded-lg px-4 py-3">
+              <option value="">Select a service</option>
+              <option>Network Infrastructure</option>
+              <option>Cloud Solutions</option>
+              <option>Cybersecurity</option>
+              <option>Managed Services</option>
+            </select>
+            <textarea required name="message" rows="5" placeholder="Tell us about your project..." class="w-full bg-black border border-[#656565] rounded-lg px-4 py-3"></textarea>
+            <button type="submit" class="w-full bg-[#c0ff6b] text-black py-4 rounded-lg hover:bg-[#a8e055]">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-black border-t border-[#656565]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex flex-col md:flex-row justify-between gap-6">
+      <div><div class="text-2xl font-bold"><span class="text-[#c0ff6b]">Element</span><span class="ml-1">Network</span></div><p class="text-sm mt-2">Innovative network solutions for modern businesses.</p></div>
+      <div class="text-sm"><a href="./services.html" class="hover:text-[#c0ff6b]">Services</a> · <a href="./about.html" class="hover:text-[#c0ff6b]">About</a> · <a href="./portfolio.html" class="hover:text-[#c0ff6b]">Portfolio</a> · <a href="./contact.html" class="hover:text-[#c0ff6b]">Contact</a></div>
+    </div>
+  </footer>
+  <script src="./script.js"></script>
+</body>
+</html>

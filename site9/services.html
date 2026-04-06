@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Element Networks</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/base.css" />
+</head>
+<body class="min-h-screen bg-white text-gray-900">
+  <nav class="sticky top-0 z-50 border-b border-gray-100 bg-white/95 backdrop-blur-sm">
+    <div class="mx-auto max-w-7xl px-6 py-4">
+      <div class="flex items-center justify-between">
+        <a href="index.html" class="flex shrink-0 items-center" aria-label="Element Networks home">
+          <img src="assets/logo.png" alt="Element Networks" class="h-9 w-auto max-w-[min(100%,200px)] object-contain object-left md:h-10" width="2000" height="617" />
+        </a>
+        <div class="hidden items-center gap-8 md:flex">
+          <a href="index.html" class="text-sm text-gray-600 transition-colors hover:text-gray-900">Home</a>
+          <a href="about.html" class="text-sm text-gray-600 transition-colors hover:text-gray-900">About</a>
+          <a href="services.html" class="text-sm font-medium text-gray-900 transition-colors">Services</a>
+          <a href="contact.html" class="text-sm text-gray-600 transition-colors hover:text-gray-900">Contact</a>
+          <a href="contact.html" class="rounded-lg bg-gray-900 px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-gray-800">Get Started</a>
+        </div>
+        <button type="button" class="p-2 text-gray-600 hover:text-gray-900 md:hidden" data-mobile-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <span data-mobile-nav-open><i data-lucide="menu" class="h-6 w-6"></i></span>
+          <span data-mobile-nav-close hidden><i data-lucide="x" class="h-6 w-6"></i></span>
+        </button>
+      </div>
+      <div id="mobile-nav" class="mt-4 space-y-3 pb-4 md:hidden" data-mobile-nav-panel hidden>
+        <a href="index.html" class="block py-2 text-sm text-gray-600 hover:text-gray-900">Home</a>
+        <a href="about.html" class="block py-2 text-sm text-gray-600 hover:text-gray-900">About</a>
+        <a href="services.html" class="block py-2 text-sm text-gray-600 hover:text-gray-900">Services</a>
+        <a href="contact.html" class="block py-2 text-sm text-gray-600 hover:text-gray-900">Contact</a>
+        <a href="contact.html" class="block w-full rounded-lg bg-gray-900 px-5 py-2 text-center text-sm font-medium text-white transition-colors hover:bg-gray-800">Get Started</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="relative overflow-hidden bg-cover bg-top bg-no-repeat py-20" style="background-image: url('asssets/page-background.jpg');">
+      <div class="pointer-events-none absolute inset-0 bg-white/75" aria-hidden="true"></div>
+      <div class="relative mx-auto max-w-7xl px-6 text-center">
+        <h1 class="mb-6 text-5xl font-bold text-gray-900">Our Services</h1>
+        <p class="mx-auto max-w-3xl text-xl text-gray-600">
+          Comprehensive network, security, and infrastructure solutions designed to transform your digital operations.
+        </p>
+        <nav class="mt-10 flex flex-wrap items-center justify-center gap-3" aria-label="Jump to service sections">
+          <a
+            href="#network-foundations"
+            class="inline-flex rounded-full border border-[#8fc240]/65 bg-[#A3D950]/50 px-4 py-2 text-sm font-medium text-gray-900 shadow-sm backdrop-blur-sm transition-colors hover:bg-[#A3D950]/70 hover:border-[#8fc240]/80"
+            >Network Foundations</a>
+          <a
+            href="#professional-services"
+            class="inline-flex rounded-full border border-[#8fc240]/65 bg-[#A3D950]/50 px-4 py-2 text-sm font-medium text-gray-900 shadow-sm backdrop-blur-sm transition-colors hover:bg-[#A3D950]/70 hover:border-[#8fc240]/80"
+            >Professional Services</a>
+          <a
+            href="#security-ndr"
+            class="inline-flex rounded-full border border-[#8fc240]/65 bg-[#A3D950]/50 px-4 py-2 text-sm font-medium text-gray-900 shadow-sm backdrop-blur-sm transition-colors hover:bg-[#A3D950]/70 hover:border-[#8fc240]/80"
+            >Security &amp; NDR</a>
+          <a
+            href="#expert-cabling"
+            class="inline-flex rounded-full border border-[#8fc240]/65 bg-[#A3D950]/50 px-4 py-2 text-sm font-medium text-gray-900 shadow-sm backdrop-blur-sm transition-colors hover:bg-[#A3D950]/70 hover:border-[#8fc240]/80"
+            >Expert Cabling</a>
+        </nav>
+      </div>
+    </section>
+
+    <section id="network-foundations" class="scroll-mt-28 border-t border-gray-200/60 bg-white py-24 md:py-28">
+      <div class="mx-auto max-w-7xl px-6 md:px-8">
+        <div class="mb-14 text-center md:mb-16">
+          <h2 class="services-heading-underline mb-0 text-3xl font-bold tracking-tight text-gray-950 md:text-[2rem]">Network Foundations</h2>
+        </div>
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-8 lg:grid-cols-3">
+          <div class="group flex h-full flex-col rounded-2xl border border-gray-200/80 bg-white p-7 shadow-sm ring-1 ring-gray-950/[0.03] transition-all duration-300 hover:border-[#c8ff6a] hover:shadow-[0_0_0_1px_rgba(200,255,120,0.88),0_0_12px_rgba(163,217,80,0.2)] hover:ring-1 hover:ring-[#dfff9a]/40 md:p-8">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#A3D950]/10 ring-1 ring-[#A3D950]/20 transition-colors duration-300 group-hover:bg-white group-hover:shadow-sm group-hover:ring-[#A3D950]/35"><i data-lucide="wifi" class="h-6 w-6 text-[#A3D950]"></i></div>
+            <h3 class="mb-3 text-xl font-bold tracking-tight text-gray-950">LAN &amp; WLAN (WiFi)</h3>
+            <p class="flex-grow text-sm font-light leading-relaxed text-gray-600">Scalable wired and wireless connectivity for small offices to massive enterprise campuses.</p>
+          </div>
+          <div class="group flex h-full flex-col rounded-2xl border border-gray-200/80 bg-white p-7 shadow-sm ring-1 ring-gray-950/[0.03] transition-all duration-300 hover:border-[#c8ff6a] hover:shadow-[0_0_0_1px_rgba(200,255,120,0.88),0_0_12px_rgba(163,217,80,0.2)] hover:ring-1 hover:ring-[#dfff9a]/40 md:p-8">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#A3D950]/10 ring-1 ring-[#A3D950]/20 transition-colors duration-300 group-hover:bg-white group-hover:shadow-sm group-hover:ring-[#A3D950]/35"><i data-lucide="globe" class="h-6 w-6 text-[#A3D950]"></i></div>
+            <h3 class="mb-3 text-xl font-bold tracking-tight text-gray-950">WAN Solutions</h3>
+            <p class="flex-grow text-sm font-light leading-relaxed text-gray-600">Securely interconnecting offices and retail sites locally or globally.</p>
+          </div>
+          <div class="group flex h-full flex-col rounded-2xl border border-gray-200/80 bg-white p-7 shadow-sm ring-1 ring-gray-950/[0.03] transition-all duration-300 hover:border-[#c8ff6a] hover:shadow-[0_0_0_1px_rgba(200,255,120,0.88),0_0_12px_rgba(163,217,80,0.2)] hover:ring-1 hover:ring-[#dfff9a]/40 md:p-8">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#A3D950]/10 ring-1 ring-[#A3D950]/20 transition-colors duration-300 group-hover:bg-white group-hover:shadow-sm group-hover:ring-[#A3D950]/35"><i data-lucide="cable" class="h-6 w-6 text-[#A3D950]"></i></div>
+            <h3 class="mb-3 text-xl font-bold tracking-tight text-gray-950">Structured Cabling</h3>
+            <p class="flex-grow text-sm font-light leading-relaxed text-gray-600">Expert physical infrastructure, cabinet installations, and high-performance wiring.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="professional-services" class="scroll-mt-28 border-t border-gray-200/60 bg-stone-100 py-24 md:py-28">
+      <div class="mx-auto max-w-7xl px-6 md:px-8">
+        <div class="mb-14 text-center md:mb-16">
+          <h2 class="services-heading-underline mb-0 text-3xl font-bold tracking-tight text-gray-950 md:text-[2rem]">Professional Services</h2>
+        </div>
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-8 lg:grid-cols-3">
+          <div class="group flex h-full flex-col rounded-2xl border border-gray-200/80 bg-white p-7 shadow-sm ring-1 ring-gray-950/[0.03] transition-all duration-300 hover:border-[#c8ff6a] hover:shadow-[0_0_0_1px_rgba(200,255,120,0.88),0_0_12px_rgba(163,217,80,0.2)] hover:ring-1 hover:ring-[#dfff9a]/40 md:p-8">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#A3D950]/10 ring-1 ring-[#A3D950]/20 transition-colors duration-300 group-hover:bg-white group-hover:shadow-sm group-hover:ring-[#A3D950]/35"><i data-lucide="clipboard-list" class="h-6 w-6 text-[#A3D950]"></i></div>
+            <h3 class="mb-3 text-xl font-bold tracking-tight text-gray-950">Assessment &amp; Planning</h3>
+            <p class="flex-grow text-sm font-light leading-relaxed text-gray-600">Comprehensive design, site surveys, and implementation roadmaps.</p>
+          </div>
+          <div class="group flex h-full flex-col rounded-2xl border border-gray-200/80 bg-white p-7 shadow-sm ring-1 ring-gray-950/[0.03] transition-all duration-300 hover:border-[#c8ff6a] hover:shadow-[0_0_0_1px_rgba(200,255,120,0.88),0_0_12px_rgba(163,217,80,0.2)] hover:ring-1 hover:ring-[#dfff9a]/40 md:p-8">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#A3D950]/10 ring-1 ring-[#A3D950]/20 transition-colors duration-300 group-hover:bg-white group-hover:shadow-sm group-hover:ring-[#A3D950]/35"><i data-lucide="folder-kanban" class="h-6 w-6 text-[#A3D950]"></i></div>
+            <h3 class="mb-3 text-xl font-bold tracking-tight text-gray-950">Project Management</h3>
+            <p class="flex-grow text-sm font-light leading-relaxed text-gray-600">End-to-end oversight using best-practice deployment strategies.</p>
+          </div>
+          <div class="group flex h-full flex-col rounded-2xl border border-gray-200/80 bg-white p-7 shadow-sm ring-1 ring-gray-950/[0.03] transition-all duration-300 hover:border-[#c8ff6a] hover:shadow-[0_0_0_1px_rgba(200,255,120,0.88),0_0_12px_rgba(163,217,80,0.2)] hover:ring-1 hover:ring-[#dfff9a]/40 md:p-8">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#A3D950]/10 ring-1 ring-[#A3D950]/20 transition-colors duration-300 group-hover:bg-white group-hover:shadow-sm group-hover:ring-[#A3D950]/35"><i data-lucide="headset" class="h-6 w-6 text-[#A3D950]"></i></div>
+            <h3 class="mb-3 text-xl font-bold tracking-tight text-gray-950">Installation &amp; Support</h3>
+            <p class="flex-grow text-sm font-light leading-relaxed text-gray-600">Commissioning, configuration, and dedicated after-sales technical care.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="security-ndr" class="scroll-mt-28 border-t border-gray-200/60 bg-white py-24 md:py-28">
+      <div class="mx-auto max-w-7xl px-6 md:px-8">
+        <div class="mb-14 text-center md:mb-16">
+          <h2 class="services-heading-underline mb-3 text-3xl font-bold tracking-tight text-gray-950 md:text-[2rem]">Security &amp; NDR</h2>
+          <p class="mx-auto max-w-2xl text-sm font-light leading-relaxed text-gray-500 md:text-base">Advanced threat detection and response capabilities</p>
+        </div>
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-8 lg:grid-cols-3">
+          <div class="group flex h-full flex-col rounded-2xl border border-gray-200/80 bg-white p-7 shadow-sm ring-1 ring-gray-950/[0.03] transition-all duration-300 hover:border-[#c8ff6a] hover:shadow-[0_0_0_1px_rgba(200,255,120,0.88),0_0_12px_rgba(163,217,80,0.2)] hover:ring-1 hover:ring-[#dfff9a]/40 md:p-8">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#A3D950]/10 ring-1 ring-[#A3D950]/20 transition-colors duration-300 group-hover:bg-white group-hover:shadow-sm group-hover:ring-[#A3D950]/35"><i data-lucide="shield" class="h-6 w-6 text-[#A3D950]"></i></div>
+            <h3 class="mb-3 text-xl font-bold tracking-tight text-gray-950">Network Detection &amp; Response</h3>
+            <p class="mb-4 flex-grow text-sm font-light leading-relaxed text-gray-600">Real-time threat detection and automated response.</p>
+            <ul class="space-y-2">
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>AI-powered threat analysis</li>
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Behavioral anomaly detection</li>
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Automated incident response</li>
+            </ul>
+          </div>
+          <div class="group flex h-full flex-col rounded-2xl border border-gray-200/80 bg-white p-7 shadow-sm ring-1 ring-gray-950/[0.03] transition-all duration-300 hover:border-[#c8ff6a] hover:shadow-[0_0_0_1px_rgba(200,255,120,0.88),0_0_12px_rgba(163,217,80,0.2)] hover:ring-1 hover:ring-[#dfff9a]/40 md:p-8">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#A3D950]/10 ring-1 ring-[#A3D950]/20 transition-colors duration-300 group-hover:bg-white group-hover:shadow-sm group-hover:ring-[#A3D950]/35"><i data-lucide="eye" class="h-6 w-6 text-[#A3D950]"></i></div>
+            <h3 class="mb-3 text-xl font-bold tracking-tight text-gray-950">DDoS Protection</h3>
+            <p class="mb-4 flex-grow text-sm font-light leading-relaxed text-gray-600">Multi-layered defense against distributed attacks.</p>
+            <ul class="space-y-2">
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Traffic filtering</li>
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Rate limiting</li>
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>24/7 monitoring</li>
+            </ul>
+          </div>
+          <div class="group flex h-full flex-col rounded-2xl border border-gray-200/80 bg-white p-7 shadow-sm ring-1 ring-gray-950/[0.03] transition-all duration-300 hover:border-[#c8ff6a] hover:shadow-[0_0_0_1px_rgba(200,255,120,0.88),0_0_12px_rgba(163,217,80,0.2)] hover:ring-1 hover:ring-[#dfff9a]/40 md:p-8">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#A3D950]/10 ring-1 ring-[#A3D950]/20 transition-colors duration-300 group-hover:bg-white group-hover:shadow-sm group-hover:ring-[#A3D950]/35"><i data-lucide="bell" class="h-6 w-6 text-[#A3D950]"></i></div>
+            <h3 class="mb-3 text-xl font-bold tracking-tight text-gray-950">Malware Defense</h3>
+            <p class="mb-4 flex-grow text-sm font-light leading-relaxed text-gray-600">Comprehensive protection against malicious software.</p>
+            <ul class="space-y-2">
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Endpoint protection</li>
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Email filtering</li>
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Web gateway security</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="expert-cabling" class="scroll-mt-28 border-t border-gray-200/60 bg-stone-100 py-24 md:py-28">
+      <div class="mx-auto max-w-7xl px-6 md:px-8">
+        <div class="mb-14 text-center md:mb-16">
+          <h2 class="services-heading-underline mb-3 text-3xl font-bold tracking-tight text-gray-950 md:text-[2rem]">Expert Cabling Infrastructure</h2>
+          <p class="mx-auto max-w-2xl text-sm font-light leading-relaxed text-gray-500 md:text-base">Professional structured cabling for optimal performance</p>
+        </div>
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-8 lg:grid-cols-3">
+          <div class="group flex h-full flex-col rounded-2xl border border-gray-200/80 bg-white p-7 shadow-sm ring-1 ring-gray-950/[0.03] transition-all duration-300 hover:border-[#c8ff6a] hover:shadow-[0_0_0_1px_rgba(200,255,120,0.88),0_0_12px_rgba(163,217,80,0.2)] hover:ring-1 hover:ring-[#dfff9a]/40 md:p-8">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#A3D950]/10 ring-1 ring-[#A3D950]/20 transition-colors duration-300 group-hover:bg-white group-hover:shadow-sm group-hover:ring-[#A3D950]/35"><i data-lucide="cable" class="h-6 w-6 text-[#A3D950]"></i></div>
+            <h3 class="mb-3 text-xl font-bold tracking-tight text-gray-950">Structured Cabling</h3>
+            <p class="mb-4 flex-grow text-sm font-light leading-relaxed text-gray-600">Category 6A and fiber optic cabling installation.</p>
+            <ul class="space-y-2">
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Data center cabling</li>
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Office cabling systems</li>
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Cable management</li>
+            </ul>
+          </div>
+          <div class="group flex h-full flex-col rounded-2xl border border-gray-200/80 bg-white p-7 shadow-sm ring-1 ring-gray-950/[0.03] transition-all duration-300 hover:border-[#c8ff6a] hover:shadow-[0_0_0_1px_rgba(200,255,120,0.88),0_0_12px_rgba(163,217,80,0.2)] hover:ring-1 hover:ring-[#dfff9a]/40 md:p-8">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#A3D950]/10 ring-1 ring-[#A3D950]/20 transition-colors duration-300 group-hover:bg-white group-hover:shadow-sm group-hover:ring-[#A3D950]/35"><i data-lucide="network" class="h-6 w-6 text-[#A3D950]"></i></div>
+            <h3 class="mb-3 text-xl font-bold tracking-tight text-gray-950">Fiber Optics</h3>
+            <p class="mb-4 flex-grow text-sm font-light leading-relaxed text-gray-600">High-speed fiber optic network deployment.</p>
+            <ul class="space-y-2">
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Single &amp; multi-mode fiber</li>
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Fusion splicing</li>
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>OTDR testing</li>
+            </ul>
+          </div>
+          <div class="group flex h-full flex-col rounded-2xl border border-gray-200/80 bg-white p-7 shadow-sm ring-1 ring-gray-950/[0.03] transition-all duration-300 hover:border-[#c8ff6a] hover:shadow-[0_0_0_1px_rgba(200,255,120,0.88),0_0_12px_rgba(163,217,80,0.2)] hover:ring-1 hover:ring-[#dfff9a]/40 md:p-8">
+            <div class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[#A3D950]/10 ring-1 ring-[#A3D950]/20 transition-colors duration-300 group-hover:bg-white group-hover:shadow-sm group-hover:ring-[#A3D950]/35"><i data-lucide="radio" class="h-6 w-6 text-[#A3D950]"></i></div>
+            <h3 class="mb-3 text-xl font-bold tracking-tight text-gray-950">Customized Design</h3>
+            <p class="mb-4 flex-grow text-sm font-light leading-relaxed text-gray-600">Tailored wireless and wired solutions.</p>
+            <ul class="space-y-2">
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Heat mapping</li>
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Capacity planning</li>
+              <li class="flex items-start text-xs font-light leading-snug text-gray-600"><span class="mr-2 text-[#A3D950]">•</span>Future-proof design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-t border-white/10 bg-gray-950 py-24 md:py-28" data-no-scroll-reveal>
+      <div class="mx-auto max-w-4xl px-6 text-center md:px-8">
+        <h2 class="mb-5 text-3xl font-bold tracking-tight text-white md:text-4xl">Ready to Transform Your Network?</h2>
+        <p class="mb-10 text-base font-light leading-relaxed text-gray-400 md:text-lg">Contact us today to discuss your network and security needs.</p>
+        <a href="contact.html" class="inline-flex items-center gap-2 rounded-xl bg-[#A3D950] px-8 py-4 text-[15px] font-medium text-gray-900 shadow-sm transition-all duration-300 hover:bg-[#8fc240] hover:shadow-md">Get Started</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-gray-900 py-12 text-white" data-no-scroll-reveal>
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="mb-8 grid grid-cols-1 gap-8 md:grid-cols-4">
+        <div>
+          <a href="index.html" class="mb-4 inline-block" aria-label="Element Networks home">
+            <img src="assets/logo.png" alt="Element Networks" class="h-10 w-auto max-w-[220px] object-contain object-left brightness-0 invert" width="2000" height="617" />
+          </a>
+          <p class="text-sm text-gray-400">Transformational networks and island-wide security solutions.</p>
+        </div>
+        <div>
+          <h4 class="mb-4 font-semibold">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html" class="text-gray-400 transition-colors hover:text-[#A3D950]">Home</a></li>
+            <li><a href="about.html" class="text-gray-400 transition-colors hover:text-[#A3D950]">About Us</a></li>
+            <li><a href="services.html" class="text-gray-400 transition-colors hover:text-[#A3D950]">Services</a></li>
+            <li><a href="contact.html" class="text-gray-400 transition-colors hover:text-[#A3D950]">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="mb-4 font-semibold">Services</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li>Network Architecture</li>
+            <li>Cyber Security</li>
+            <li>Managed Services</li>
+            <li>Infrastructure Cabling</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="mb-4 font-semibold">Contact</h4>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-center gap-2 text-gray-400">
+              <i data-lucide="mail" class="h-4 w-4 shrink-0 text-[#A3D950]"></i>
+              <a href="mailto:info@element-networks.com" class="transition-colors hover:text-[#A3D950]">info@element-networks.com</a>
+            </li>
+            <li class="flex items-center gap-2 text-gray-400">
+              <i data-lucide="phone" class="h-4 w-4 shrink-0 text-[#A3D950]"></i>
+              <a href="tel:02522" class="transition-colors hover:text-[#A3D950]">025 22</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
+        <p>© <span data-footer-year></span> Element Networks. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="fixed bottom-8 right-8 z-40 rounded-full bg-gray-900 p-3 text-white shadow-lg transition-all duration-200 hover:bg-[#A3D950] hover:text-gray-900" data-scroll-top hidden aria-label="Scroll to top">
+    <i data-lucide="arrow-up" class="h-5 w-5"></i>
+  </button>
+
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

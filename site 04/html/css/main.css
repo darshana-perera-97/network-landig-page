@@ -1,0 +1,61 @@
+/**
+ * Element Networks — static HTML companion to nextjs/src/app/App.tsx
+ * Tailwind utilities are loaded via CDN in index.html; this file holds
+ * gradients and small helpers that mirror the React layout.
+ */
+
+.card-gradient {
+  background: linear-gradient(to bottom right, #f8f8f8, #ffffff);
+}
+
+/* Home hero: soft mesh + optional grid */
+.hero-surface {
+  background:
+    radial-gradient(ellipse 90% 70% at 85% 15%, rgba(192, 255, 107, 0.18), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 10% 90%, rgba(0, 0, 0, 0.04), transparent 50%),
+    linear-gradient(180deg, #f8f8f8 0%, #ffffff 55%);
+}
+
+.hero-grid-lines {
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 75% 65% at 50% 45%, black 20%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse 75% 65% at 50% 45%, black 20%, transparent 70%);
+}
+
+/* Hero video strip: smooth reveal when scrolled into view */
+.js-video-reveal {
+  opacity: 0;
+  transform: translate3d(0, 1.25rem, 0);
+  transition:
+    opacity 0.85s ease,
+    transform 0.85s ease;
+}
+
+.js-video-reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js-video-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Screen-reader only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

@@ -1,0 +1,5 @@
+<svg width="220" height="48" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12 30C18 26 22 19 23 12C29 17 33 22 35 30H12Z" fill="#38BDF8"/>
+  <path d="M20 33H40" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+  <text x="132" y="31" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#F8FAFC">MIKROTIK</text>
+</svg>

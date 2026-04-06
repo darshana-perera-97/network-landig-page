@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Element Network - Services</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="bg-black text-[#d5d5d5]">
+  <header class="fixed top-0 left-0 right-0 z-50 bg-black/95 backdrop-blur-sm border-b border-[#656565]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="./index.html" class="text-2xl font-bold"><span class="text-[#c0ff6b]">Element</span><span class="ml-1 text-[#d5d5d5]">Network</span></a>
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="./index.html" class="hover:text-[#c0ff6b]">Home</a><a href="./services.html" class="text-[#c0ff6b]">Services</a><a href="./about.html" class="hover:text-[#c0ff6b]">About</a><a href="./portfolio.html" class="hover:text-[#c0ff6b]">Portfolio</a><a href="./contact.html" class="hover:text-[#c0ff6b]">Contact</a>
+        </nav>
+        <a href="./contact.html" class="hidden md:block bg-[#c0ff6b] text-black px-6 py-2 rounded-lg hover:bg-[#a8e055]">Get Started</a>
+        <button id="mobile-menu-btn" class="md:hidden text-[#d5d5d5] text-xl" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-black border-t border-[#656565]">
+      <nav class="flex flex-col px-4 py-4 space-y-3">
+        <a href="./index.html">Home</a><a href="./services.html" class="text-[#c0ff6b]">Services</a><a href="./about.html">About</a><a href="./portfolio.html">Portfolio</a><a href="./contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="pt-16">
+    <section class="py-20 bg-gradient-to-b from-[#656565]/20 to-black text-center">
+      <h1 class="text-5xl md:text-6xl font-bold">Our <span class="text-[#c0ff6b]">Services</span></h1>
+      <p class="text-xl max-w-3xl mx-auto mt-6 px-4">Comprehensive IT and network solutions designed to drive your business forward.</p>
+    </section>
+    <section class="py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <article class="card-fade rounded-lg p-8"><h3 class="text-2xl font-bold mb-3">Network Infrastructure</h3><p>Design and implement robust network architectures.</p><ul class="mt-4 space-y-1 text-sm"><li>→ LAN/WAN Implementation</li><li>→ Network Optimization</li><li>→ Performance Monitoring</li></ul></article>
+        <article class="card-fade rounded-lg p-8"><h3 class="text-2xl font-bold mb-3">Cloud Solutions</h3><p>Seamlessly migrate to cloud with expert consultation.</p><ul class="mt-4 space-y-1 text-sm"><li>→ Cloud Migration</li><li>→ Hybrid Cloud</li><li>→ Cost Optimization</li></ul></article>
+        <article class="card-fade rounded-lg p-8"><h3 class="text-2xl font-bold mb-3">Cybersecurity</h3><p>Protect your business with comprehensive security.</p><ul class="mt-4 space-y-1 text-sm"><li>→ Security Audits</li><li>→ Threat Detection</li><li>→ Firewall Management</li></ul></article>
+        <article class="card-fade rounded-lg p-8"><h3 class="text-2xl font-bold mb-3">Data Center Services</h3><p>Build and manage efficient data centers.</p></article>
+        <article class="card-fade rounded-lg p-8"><h3 class="text-2xl font-bold mb-3">Wireless Solutions</h3><p>Deploy secure and high-performance wireless networks.</p></article>
+        <article class="card-fade rounded-lg p-8"><h3 class="text-2xl font-bold mb-3">Managed Services</h3><p>24/7 monitoring and support for your infrastructure.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-black border-t border-[#656565]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex flex-col md:flex-row justify-between gap-6">
+      <div><div class="text-2xl font-bold"><span class="text-[#c0ff6b]">Element</span><span class="ml-1">Network</span></div><p class="text-sm mt-2">Innovative network solutions for modern businesses.</p></div>
+      <div class="text-sm"><a href="./services.html" class="hover:text-[#c0ff6b]">Services</a> · <a href="./about.html" class="hover:text-[#c0ff6b]">About</a> · <a href="./portfolio.html" class="hover:text-[#c0ff6b]">Portfolio</a> · <a href="./contact.html" class="hover:text-[#c0ff6b]">Contact</a></div>
+    </div>
+  </footer>
+  <script src="./script.js"></script>
+</body>
+</html>

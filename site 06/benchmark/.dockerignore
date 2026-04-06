@@ -1,0 +1,25 @@
+# dependencies
+node_modules
+
+# next build output
+.next
+out
+
+# local env and editor files
+.env
+.env.*
+.vscode
+
+# local virtual envs
+env
+venv
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# misc
+.git
+.gitignore
+README.md

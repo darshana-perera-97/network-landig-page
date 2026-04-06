@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services — Element Networks</title>
+    <meta name="description" content="Network, wireless, security, NDR, cabling, and professional services from Element Networks." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              accent: "#c0ff6b",
+              "accent-hover": "#b0ef5b",
+              muted: "#656565",
+              border: "#d5d5d5",
+              surface: "#f8f8f8",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="min-h-screen bg-white text-black antialiased">
+    <nav class="fixed top-0 left-0 right-0 z-50 border-b border-border bg-white/95 backdrop-blur-sm" aria-label="Primary">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+        <a href="index.html" class="flex items-center gap-2">
+          <span class="h-8 w-8 rounded-sm bg-accent" aria-hidden="true"></span>
+          <span class="text-xl text-black">Element Networks</span>
+        </a>
+        <div class="hidden items-center gap-8 md:flex">
+          <a href="about.html" class="text-muted transition-colors hover:text-black">About</a>
+          <a href="services.html" class="font-medium text-black" aria-current="page">Services</a>
+          <a href="contact.html" class="text-muted transition-colors hover:text-black">Contact</a>
+        </div>
+        <div class="flex items-center gap-3">
+          <button
+            type="button"
+            class="inline-flex items-center justify-center rounded-sm border border-border px-3 py-2 text-muted md:hidden"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            id="nav-toggle"
+          >
+            <span class="sr-only">Open menu</span>
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+          <a href="contact.html" class="hidden rounded-sm bg-accent px-6 py-2 text-black transition-colors hover:bg-accent-hover md:inline-block">Get Started</a>
+        </div>
+      </div>
+      <div id="mobile-menu" class="hidden border-t border-border bg-white px-6 py-4 md:hidden" hidden>
+        <div class="flex flex-col gap-4 text-muted">
+          <a href="about.html" class="transition-colors hover:text-black">About</a>
+          <a href="services.html" class="font-medium text-black">Services</a>
+          <a href="contact.html" class="transition-colors hover:text-black">Contact</a>
+          <a href="contact.html" class="inline-block w-fit rounded-sm bg-accent px-6 py-2 text-black transition-colors hover:bg-accent-hover">Get Started</a>
+        </div>
+      </div>
+    </nav>
+
+    <header class="border-b border-border bg-surface px-6 pb-12 pt-28">
+      <div class="mx-auto max-w-7xl">
+        <p class="mb-2 text-sm font-medium uppercase tracking-wide text-muted">What we do</p>
+        <h1 class="text-4xl text-black md:text-5xl">Services & capabilities</h1>
+        <p class="mt-4 max-w-2xl text-lg text-muted">
+          End-to-end network infrastructure—from design and deployment to security and ongoing support.
+        </p>
+      </div>
+    </header>
+
+    <section class="px-6 py-20">
+      <div class="mx-auto max-w-7xl">
+        <div class="mb-16 text-center">
+          <div class="mb-4 inline-block rounded-sm bg-accent px-4 py-1 text-black">Our Services</div>
+          <h2 class="mb-4 text-3xl text-black md:text-4xl">Comprehensive Network Solutions</h2>
+          <p class="mx-auto max-w-2xl text-muted">
+            From design to implementation, we provide end-to-end solutions for your network infrastructure
+          </p>
+        </div>
+
+        <div class="mb-12 grid gap-8 md:grid-cols-3">
+          <article class="group rounded-sm border border-border bg-white p-8 transition-colors hover:border-accent">
+            <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-sm bg-accent/10 transition-colors group-hover:bg-accent">
+              <div class="h-6 w-6 rounded-sm bg-accent transition-colors group-hover:bg-black"></div>
+            </div>
+            <h3 class="mb-4 text-xl text-black">Network Services</h3>
+            <p class="mb-6 text-muted">
+              Designing, deploying, maintaining and supporting network infrastructure for private and public sector industries.
+            </p>
+            <ul class="space-y-2 text-muted">
+              <li class="flex items-center gap-2">
+                <span class="h-1.5 w-1.5 rounded-full bg-accent"></span>
+                Local Area Networks (LAN)
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="h-1.5 w-1.5 rounded-full bg-accent"></span>
+                WiFi Networks (WLAN)
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="h-1.5 w-1.5 rounded-full bg-accent"></span>
+                Wide Area Networks (WAN)
+              </li>
+            </ul>
+          </article>
+
+          <article class="group rounded-sm border border-border bg-white p-8 transition-colors hover:border-accent">
+            <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-sm bg-accent/10 transition-colors group-hover:bg-accent">
+              <div class="h-6 w-6 rounded-sm bg-accent transition-colors group-hover:bg-black"></div>
+            </div>
+            <h3 class="mb-4 text-xl text-black">Wireless Networking</h3>
+            <p class="mb-6 text-muted">
+              Revolutionizing connectivity with cutting-edge wireless technologies for businesses of all sizes.
+            </p>
+            <ul class="space-y-2 text-muted">
+              <li class="flex items-center gap-2">
+                <span class="h-1.5 w-1.5 rounded-full bg-accent"></span>
+                Seamless indoor coverage
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="h-1.5 w-1.5 rounded-full bg-accent"></span>
+                Expansive outdoor connectivity
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="h-1.5 w-1.5 rounded-full bg-accent"></span>
+                Optimized architecture
+              </li>
+            </ul>
+          </article>
+
+          <article class="group rounded-sm border border-border bg-white p-8 transition-colors hover:border-accent">
+            <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-sm bg-accent/10 transition-colors group-hover:bg-accent">
+              <div class="h-6 w-6 rounded-sm bg-accent transition-colors group-hover:bg-black"></div>
+            </div>
+            <h3 class="mb-4 text-xl text-black">Network Security</h3>
+            <p class="mb-6 text-muted">
+              Robust security solutions that safeguard the integrity and confidentiality of data across enterprise networks.
+            </p>
+            <ul class="space-y-2 text-muted">
+              <li class="flex items-center gap-2">
+                <span class="h-1.5 w-1.5 rounded-full bg-accent"></span>
+                Advanced firewalls
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="h-1.5 w-1.5 rounded-full bg-accent"></span>
+                Intrusion detection
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="h-1.5 w-1.5 rounded-full bg-accent"></span>
+                Secure access controls
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-black px-6 py-20">
+      <div class="mx-auto max-w-7xl">
+        <div class="grid items-center gap-16 md:grid-cols-2">
+          <div>
+            <div class="mb-4 inline-block rounded-sm bg-accent px-4 py-1 text-black">Professional Services</div>
+            <h2 class="mb-6 text-3xl text-white md:text-4xl">Expert Solutions, Tailored to Your Needs</h2>
+            <p class="mb-8 leading-relaxed text-[#d5d5d5]">
+              At Element Networks we design, install, commission and support networks with our
+              experienced and accredited professional services teams.
+            </p>
+            <a href="contact.html" class="inline-block rounded-sm bg-accent px-8 py-3 text-black transition-colors hover:bg-accent-hover">Learn More</a>
+          </div>
+          <div class="space-y-4">
+            <div class="flex items-start gap-4 rounded-sm border border-white/20 bg-white/5 p-4">
+              <span class="mt-1 text-accent">✓</span>
+              <span class="text-white">Project planning and best-practice deployment strategies</span>
+            </div>
+            <div class="flex items-start gap-4 rounded-sm border border-white/20 bg-white/5 p-4">
+              <span class="mt-1 text-accent">✓</span>
+              <span class="text-white">Design, implementation and commissioning</span>
+            </div>
+            <div class="flex items-start gap-4 rounded-sm border border-white/20 bg-white/5 p-4">
+              <span class="mt-1 text-accent">✓</span>
+              <span class="text-white">WiFi and LAN surveys</span>
+            </div>
+            <div class="flex items-start gap-4 rounded-sm border border-white/20 bg-white/5 p-4">
+              <span class="mt-1 text-accent">✓</span>
+              <span class="text-white">Network and security audits</span>
+            </div>
+            <div class="flex items-start gap-4 rounded-sm border border-white/20 bg-white/5 p-4">
+              <span class="mt-1 text-accent">✓</span>
+              <span class="text-white">Cyber Security Vulnerability Risk Assessments</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-6 py-20">
+      <div class="mx-auto max-w-7xl">
+        <div class="grid gap-8 md:grid-cols-2">
+          <div class="card-gradient rounded-sm border border-border p-12">
+            <h3 class="mb-4 text-2xl text-black">Network Detection & Response</h3>
+            <p class="mb-6 leading-relaxed text-muted">
+              Detect, investigate, and neutralize threats across your network before they cause damage.
+              Next-generation visibility and response capabilities through partnerships with leading NDR vendors.
+            </p>
+            <a href="contact.html" class="inline-flex items-center gap-2 text-black transition-all hover:gap-3">
+              Learn More <span class="text-accent">→</span>
+            </a>
+          </div>
+
+          <div class="card-gradient rounded-sm border border-border p-12">
+            <h3 class="mb-4 text-2xl text-black">Expert Cabling Infrastructure</h3>
+            <p class="mb-6 leading-relaxed text-muted">
+              A reliable and high-performance network starts with the right infrastructure.
+              Comprehensive site surveys, cabinet installations, and testing services.
+            </p>
+            <a href="contact.html" class="inline-flex items-center gap-2 text-black transition-all hover:gap-3">
+              Learn More <span class="text-accent">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-accent px-6 py-16">
+      <div class="mx-auto max-w-4xl text-center">
+        <h2 class="mb-4 text-3xl text-black md:text-4xl">Discuss your next project</h2>
+        <p class="mb-8 text-lg text-black/80">We will help you scope network and security work that fits your organisation.</p>
+        <a href="contact.html" class="inline-block rounded-sm bg-black px-8 py-3 text-white transition-colors hover:bg-muted">Contact us</a>
+      </div>
+    </section>
+
+    <footer class="bg-black px-6 py-12 text-white">
+      <div class="mx-auto max-w-7xl">
+        <div class="mb-8 grid gap-8 md:grid-cols-4">
+          <div>
+            <div class="mb-4 flex items-center gap-2">
+              <span class="h-8 w-8 rounded-sm bg-accent" aria-hidden="true"></span>
+              <span class="text-xl">Element Networks</span>
+            </div>
+            <p class="text-[#d5d5d5]">Transformational network and security solutions island wide.</p>
+          </div>
+          <div>
+            <h4 class="mb-4 font-medium">Services</h4>
+            <ul class="space-y-2 text-[#d5d5d5]">
+              <li><a href="services.html" class="transition-colors hover:text-accent">Network Services</a></li>
+              <li><a href="services.html" class="transition-colors hover:text-accent">Wireless Networking</a></li>
+              <li><a href="services.html" class="transition-colors hover:text-accent">Network Security</a></li>
+              <li><a href="services.html" class="transition-colors hover:text-accent">Cabling Infrastructure</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="mb-4 font-medium">Company</h4>
+            <ul class="space-y-2 text-[#d5d5d5]">
+              <li><a href="about.html" class="transition-colors hover:text-accent">About Us</a></li>
+              <li><a href="#" class="transition-colors hover:text-accent">Case Studies</a></li>
+              <li><a href="#" class="transition-colors hover:text-accent">Careers</a></li>
+              <li><a href="contact.html" class="transition-colors hover:text-accent">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="mb-4 font-medium">Industries</h4>
+            <ul class="space-y-2 text-[#d5d5d5]">
+              <li>Healthcare</li>
+              <li>Hospitality</li>
+              <li>Education</li>
+              <li>Enterprise</li>
+            </ul>
+          </div>
+        </div>
+        <div class="border-t border-muted pt-8 text-center text-[#d5d5d5]">
+          <p>© 2026 Element Networks. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

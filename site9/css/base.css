@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Lucide replaces <i> with SVG; keep icon sizing */
+[data-lucide] {
+  display: inline-block;
+}
+
+/* Page load / scroll-in motion (toggle classes via app.js) */
+.page-load-animate {
+  opacity: 0;
+  transform: translate3d(0, 1.25rem, 0);
+  transition:
+    opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--page-load-delay, 0s);
+  will-change: opacity, transform;
+}
+
+.page-load-animate.page-load-animate-active {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+.page-load-animate-child {
+  opacity: 0;
+  transform: translate3d(0, 0.75rem, 0);
+  transition:
+    opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--child-reveal-delay, 0s);
+  will-change: opacity, transform;
+}
+
+.page-load-animate-child.page-load-animate-active {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-load-animate,
+  .page-load-animate-child {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+}
+
+/* Services page: animated green underline on card-section headings */
+.services-heading-underline {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.45rem;
+}
+
+.services-heading-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #A3D950 0%, #8fc240 100%);
+  transform: scaleX(0);
+  transform-origin: center;
+  opacity: 0;
+  animation: services-underline-reveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: 0.15s;
+}
+
+@keyframes services-underline-reveal {
+  from {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  55% {
+    opacity: 1;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .services-heading-underline::after {
+    animation: none;
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
